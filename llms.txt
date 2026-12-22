@@ -1,0 +1,39 @@
+---
+layout: null
+sitemap: false
+---
+
+# Label Recognizer - Mobile Editions (Capture Vision v3.x)
+
+> This Layer URL: https://www.dynamsoft.com/label-recognition/docs/mobile/
+
+This documentation covers Dynamsoft Label Recognizer in Dynamsoft Capture Vision v3.x. It defines the Label Recognizer APIs for Android, iOS, .NET MAUI, Flutter, and React Native editions.
+
+**Language Editions:**
+- Android: https://www.dynamsoft.com/label-recognition/docs/mobile/programming/android/api-reference/label-recognizer-module.html
+- iOS: https://www.dynamsoft.com/label-recognition/docs/mobile/programming/objectivec-swift/api-reference/label-recognizer-module.html
+- .NET MAUI: https://www.dynamsoft.com/label-recognition/docs/mobile/programming/maui/api-reference/label-recognizer-module.html
+- Flutter: https://www.dynamsoft.com/label-recognition/docs/mobile/programming/flutter/api-reference/recognized-text-lines-result.html
+- React Native: https://www.dynamsoft.com/label-recognition/docs/mobile/programming/react-native/api-reference/recognized-text-lines-result.html
+
+## LLM Guidance
+
+- Text recognition runs through `CaptureVisionRouter` of the Workflow Layer. The default preset template for it is `RecognizeTextLines_Default`. The presets `RecognizeNumbers`, `RecognizeLetters`, `RecognizeNumbersAndLetters`, `RecognizeNumbersAndUppercaseLetters`, and `RecognizeUppercaseLetters` focus on the characters in their names.
+- The recognized text arrives as a `RecognizedTextLinesResult`, which holds `TextLineResultItem` objects.
+- `SimplifiedLabelRecognizerSettings` changes common label recognition settings in code.
+- `LabelRecognizerTaskSetting` parameters are defined in the Core Concepts & Parameter Layer: https://www.dynamsoft.com/capture-vision/docs/core/parameters/reference/label-recognizer-task-settings/
+
+## Related Layers
+
+**Workflow Layer (CaptureVisionRouter):**
+- Server Editions: https://www.dynamsoft.com/capture-vision/docs/server/llms.txt
+- Web Editions: https://www.dynamsoft.com/capture-vision/docs/web/llms.txt
+- Mobile Editions: https://www.dynamsoft.com/capture-vision/docs/mobile/llms.txt
+
+**Core Concepts & Parameter Layer:**
+- Parameter & Architecture Reference: https://www.dynamsoft.com/capture-vision/docs/core/llms.txt
+
+## Pages
+
+{% for article in site.pages %}{% if article.title and article.url != '/search.html' %}{% unless article.ignore %}- [{{article.title}}](https://www.dynamsoft.com{{ article.url | relative_url | replace: '.html', '.md' }}): {{ article.description }}{% endunless %}{% endif %}
+{% endfor %}
