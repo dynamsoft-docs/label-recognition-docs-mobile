@@ -25,10 +25,10 @@ interface SimplifiedLabelRecognizerSettings
 | -------- | ----- | ----------- |
 | [`grayscaleTransformationModes`](#grayscaletransformationmodes) | *Array\<EnumGrayscaleTransformationMode\>* | The grayscale transformation modes in an array of [`EnumGrayscaleTransformationMode`]({{ site.dcv_react_native_api}}core/enum/grayscale-transformation-mode.html). |
 | [`grayscaleEnhancementModes`](#grayscaleenhancementmodes) | *Array\<EnumGrayscaleEnhancementMode\>* | The grayscale enhancement modes in an array of [`EnumGrayscaleEnhancementMode`]({{ site.dcv_react_native_api}}core/enum/grayscale-enhancement-mode.html). |
-| [`characterModelName`](#charactermodelname) | *String* | Specify a character model by its name. |
-| [`lineStringRegExPattern`](#linestringregexpattern) | *String* | The RegEx pattern of the text line string to filter out the unqualified results. |
-| [`maxThreadsInOneTask`](#maxthreadsinonetask) | *int* | The maximum available threads count in one label recognition task. |
-| [`scaleDownThreshold`](#scaledownthreshold) | *int* | The threshold for image shrinking when dealing with large images. |
+| [`characterModelName`](#charactermodelname) | *string* | Specify a character model by its name. |
+| [`lineStringRegExPattern`](#linestringregexpattern) | *string* | The RegEx pattern of the text line string to filter out the unqualified results. |
+| [`maxThreadsInOneTask`](#maxthreadsinonetask) | *number* | The maximum available threads count in one label recognition task. |
+| [`scaleDownThreshold`](#scaledownthreshold) | *number* | The threshold for image shrinking when dealing with large images. |
 
 ### grayscaleTransformationModes
 
@@ -74,8 +74,6 @@ The RegEx pattern of the text line string to filter out the unqualified results.
 lineStringRegExPattern?: string
 ```
 
-**Remarks**
-
 ### maxThreadsInOneTask
 
 The maximum available threads count in one label recognition task.
@@ -83,8 +81,6 @@ The maximum available threads count in one label recognition task.
 ```js
 maxThreadsInOneTask?: number
 ```
-
-**Remarks**
 
 ### scaleDownThreshold
 
