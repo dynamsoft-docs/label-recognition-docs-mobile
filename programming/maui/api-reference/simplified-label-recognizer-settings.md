@@ -16,7 +16,7 @@ The `SimplifiedLabelRecognizerSettings` class contains settings for label recogn
 
 *Namespace:* Dynamsoft.LabelRecognizer.Maui
 
-*Assembly:* Dynamsoft.LabelRecognizer.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 class SimplifiedLabelRecognizerSettings
@@ -26,7 +26,7 @@ class SimplifiedLabelRecognizerSettings
 
 | Property | Type | Description |
 | --------- | ---- | ----------- |
-| [`GrayscaleTransformationModes`](#grayscaletransformationmodes) | *EnumGrayscaleTransformationMode[]* | Set the grayscale transformation modes with an array of enumeration [`GrayscaleTransformationMode`]({{ site.dcv_enumerations}}core/grayscale-transformation-mode.html). |
+| [`GrayscaleTransformationModes`](#grayscaletransformationmodes) | *EnumGrayscaleTransformationMode[]* | Set the grayscale transformation modes with an array of enumeration [`GrayscaleTransformationMode`]({{ site.dcv_maui_api }}core/enum/grayscale-transformation-mode.html). |
 | [`GrayscaleEnhancementModes`](#grayscaleenhancementmodes) | *EnumGrayscaleEnhancementMode[]* | Set the grayscale enhancement modes with an array of enumeration [`GrayscaleEnhancementMode`]({{ site.dcv_maui_api }}core/enum/grayscale-enhancement-mode.html). |
 | [`CharacterModelName`](#charactermodelname) | *String* | Specify a character model by its name. |
 | [`LineStringRegExPattern`](#linestringregexpattern) | *String* | Set the RegEx pattern of the text line string to filter out the unqualified results. |
@@ -35,7 +35,7 @@ class SimplifiedLabelRecognizerSettings
 
 ### GrayscaleTransformationModes
 
-Set the grayscale transformation modes with an array of enumeration [`GrayscaleTransformationMode`]({{ site.dcv_enumerations}}core/grayscale-transformation-mode.html).
+Set the grayscale transformation modes with an array of enumeration [`GrayscaleTransformationMode`]({{ site.dcv_maui_api }}core/enum/grayscale-transformation-mode.html).
 
 ```csharp
 EnumGrayscaleTransformationMode[] GrayscaleTransformationModes { get; set ; }
