@@ -19,7 +19,7 @@ In this article, you will learn:
 
 ## Introduction
 
-UI configuration APIs are all included in the [CameraView]({{site.dce_ios}}auxiliary-api/dcecameraview.html){:target="_blank"} class. All the UI configurations are implemented via the CameraView instance. You can use the following steps to get prepared for UI configurations. These steps are also mentioned in the [Getting started](../user-guide.md).
+UI configuration APIs are all included in the [CameraView]({{site.dce_ios}}auxiliary-api/dcecameraview.html){:target="_blank"} class. All the UI configurations are implemented via the CameraView instance. You can use the following steps to get prepared for UI configurations. These steps are also mentioned in the [Camera Enhancer guide]({{ site.dce_ios }}guide/guide.html){:target="_blank"}.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -54,7 +54,7 @@ layer.visible = true;
 // Get the layer first.
 let layer = cameraView.getDrawingLayer(DrawingLayerId.DLR.rawValue)
 // Set the visible property to true or false to control the visibility.
-layer.visible = true
+layer?.visible = true
 ```
 
 Set the style of the highlight overlays with a preset style:
@@ -75,7 +75,7 @@ DSDrawingLayer *layer = [self.cameraView getDrawingLayer:DSDrawingLayerIdDLR];
 // Get the layer first.
 let layer = cameraView.getDrawingLayer(DrawingLayerId.DLR.rawValue)
 // Change the style of the layer.
-layer.setDefaultStyle(DrawingStyleId.blueStroke.rawValue)
+layer?.setDefaultStyle(DrawingStyleId.blueStroke.rawValue)
 ```
 
 Set the style of the highlight overlays with a user-defined style:
@@ -89,7 +89,7 @@ Set the style of the highlight overlays with a user-defined style:
 // Get the layer first.
 DSDrawingLayer *layer = [self.cameraView getDrawingLayer:DSDrawingLayerIdDLR];
 // Create a new DrawingStyle via the DrawingStyleManager.
-NSInteger userDefinedStyle = [DSDrawingStyleManager createDrawingStyle:UIColor.blueColor strokeWidth:2 fillColor:UIColor.blueColor textColor:UIColor.blueColor font:UIFontTextStyleTitle1];
+NSInteger userDefinedStyle = [DSDrawingStyleManager createDrawingStyle:UIColor.blueColor strokeWidth:2 fillColor:UIColor.blueColor textColor:UIColor.blueColor font:[UIFont preferredFontForTextStyle:UIFontTextStyleTitle1]];
 // Set the newly created DrawingStyle to the layer.
 [layer setDefaultStyle:userDefinedStyle];
 ```
@@ -98,9 +98,9 @@ NSInteger userDefinedStyle = [DSDrawingStyleManager createDrawingStyle:UIColor.b
 // Get the layer first.
 let layer = cameraView.getDrawingLayer(DrawingLayerId.DLR.rawValue)
 // Create a new DrawingStyle via the DrawingStyleManager.
-let styleID = DrawingStyleManager.createDrawingStyle(UIColor.red, strokeWidth: 1, fill: UIColor.init(red: 255, green: 0, blue: 0, alpha: 0.1), textColor: UIColor.red, font:UIFont.systemFont(ofSize: 1) )
+let styleID = DrawingStyleManager.createDrawingStyle(UIColor.red, strokeWidth: 1, fill: UIColor.init(red: 1, green: 0, blue: 0, alpha: 0.1), textColor: UIColor.red, font:UIFont.systemFont(ofSize: 1) )
 // Set the newly created DrawingStyle to the layer.
-layer.setDefaultStyle(styleID)
+layer?.setDefaultStyle(styleID)
 ```
 
 ## How to add a clickable Torchlight Button
@@ -138,5 +138,5 @@ cameraView.torchButtonVisible = true
 2. 
 ```swift
 // You can change the position, size, and displayed image of the button.
-cameraView.setTorchButton(CGRect(x:50, y:50, width:50, height:50), torchOnImage:nil, torchOffImage:nil)
+cameraView.setTorchButton(frame: CGRect(x:50, y:50, width:50, height:50), torchOnImage:nil, torchOffImage:nil)
 ```

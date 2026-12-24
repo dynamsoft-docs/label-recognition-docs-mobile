@@ -19,9 +19,12 @@ In this article, you will learn:
 
 ## Preparations
 
-UI configuration APIs are all included in the [CameraView]({{ site.dce_android }}auxiliary-api/dcecameraview.html){:target="_blank"} class. All the UI configurations are implemented via the `CameraView` instance. You can use the following steps to get prepared for UI configurations. These steps are also mentioned in the [Getting started](user-guide.md).
+UI configuration APIs are all included in the [CameraView]({{ site.dce_android }}auxiliary-api/dcecameraview.html){:target="_blank"} class. All the UI configurations are implemented via the `CameraView` instance. You can use the following steps to get prepared for UI configurations. These steps are also mentioned in the [Camera Enhancer guide]({{ site.dce_android }}guide/guide.html){:target="_blank"}.
 
 ```java
+import android.graphics.Color;
+import android.graphics.Point;
+
 import com.dynamsoft.dce.*;
 ```
 
@@ -51,7 +54,7 @@ Set the style of the highlight overlays with a user-defined style:
 // Get the layer first.
 DrawingLayer layer = cameraView.getDrawingLayer(DrawingLayer.DLR_LAYER_ID);
 // Create a new DrawingStyle via the DrawingStyleManager.
-int style = DrawingStyleManager.createDrawingStyle(R.color.white, 1.0f,R.color.white,R.color.white);
+int style = DrawingStyleManager.createDrawingStyle(Color.WHITE, 1.0f, Color.WHITE, Color.WHITE);
 // Set the newly created DrawingStyle to the layer.
 layer.setDefaultStyle(style);
 ```
