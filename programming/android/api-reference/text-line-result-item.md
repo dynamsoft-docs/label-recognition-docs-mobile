@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: TextLineResultItem - Dynamsoft Label Recognizer Android Edition
-description: The class TextLineResultItem of Dynamsoft Label Recognizer Android edition represents a text line result item recognized by a document layout analysis engine.
+description: The class TextLineResultItem of Dynamsoft Label Recognizer Android edition represents a single line of recognized text.
 keywords: Text line result item
 needGenerateH3Content: true
 needAutoGenerateSidebar: true

@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: TextLineResultItem - Dynamsoft Capture Vision React Native Edition
-description: Interface TextLineResultItem of Dynamsoft Capture Vision React Native edition represents a text line result item recognized by a document layout analysis engine.
+description: Interface TextLineResultItem of Dynamsoft Capture Vision React Native edition represents a single line of recognized text.
 keywords: Text line result item
 needGenerateH3Content: true
 needAutoGenerateSidebar: true

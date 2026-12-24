@@ -1,7 +1,7 @@
 ---
 layout: search-page
-title: Dynamsoft Label Recognition SDK Documentation Search
-keywords: Dynamsoft Label Recognition SDK Documentation Search
+title: Dynamsoft Label Recognizer SDK Documentation Search
+keywords: Dynamsoft Label Recognizer SDK Documentation Search
 cx: 53a201f66061dfc84
 hasFacets: true
 ---
