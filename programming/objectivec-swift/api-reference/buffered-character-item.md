@@ -34,13 +34,13 @@ class BufferedCharacterItem: NSObject
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`character`](#character) | *NSString \** | The string that represents the character. |
+| [`character`](#character) | *unichar* | The character value of the buffered character. |
 | [`image`](#image) | *DSImageData \** | The image data of the buffered character. |
 | [`features`](#features) | *NSDictionary<NSNumber \*, NSNumber \*> \** | A `NSDictionary` that represents all buffered character features. The values of the dictionary are float type. |
 
 ### character
 
-The string that represents the character.
+The character value of the buffered character.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -48,11 +48,11 @@ The string that represents the character.
 >
 >1. 
 ```objc
-@property (nonatomic, readonly) NSString * character;
+@property (nonatomic, readonly) unichar character;
 ```
 2. 
 ```swift
-var character: String { get }
+var character: unichar { get }
 ```
 
 ### image
@@ -82,7 +82,7 @@ A `NSDictionary` that represents all buffered character features. The values of 
 >
 >1. 
 ```objc
-@property (nonatomic, readonly) NSDictionary<NSNumber *, NSNumber *> * features;
+@property (nonatomic, readonly, copy) NSDictionary<NSNumber *, NSNumber *> * features;
 ```
 2. 
 ```swift

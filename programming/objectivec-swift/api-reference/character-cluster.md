@@ -34,12 +34,12 @@ class CharacterCluster: NSObject
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`character`](#character) | *NSString \** | The string that represents the character. |
+| [`character`](#character) | *unichar* | The character value of the character cluster. |
 | [`mean`](#mean) | *DSBufferedCharacterItem \** | The mean value of the character cluster, of type `BufferedCharacterItem`. |
 
 ### character
 
-The string that represents the character.
+The character value of the character cluster.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -47,11 +47,11 @@ The string that represents the character.
 >
 >1. 
 ```objc
-@property (nonatomic, readonly) NSString * character;
+@property (nonatomic, readonly) unichar character;
 ```
 2. 
 ```swift
-var character: String { get }
+var character: unichar { get }
 ```
 
 ### mean
