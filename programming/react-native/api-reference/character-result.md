@@ -31,6 +31,7 @@ interface CharacterResult
 | [`characterHConfidence`](#characterhconfidence) | *number* | The confidence score for the highest confidence character. |
 | [`characterMConfidence`](#charactermconfidence) | *number* | The confidence score for the medium confidence character. |
 | [`characterLConfidence`](#characterlconfidence) | *number* | The confidence score for the lowest confidence character. |
+| [`location`](#location) | *Quadrilateral* | The location of the character. |
 
 ### characterH
 
@@ -78,4 +79,12 @@ The confidence score for the lowest confidence character.
 
 ```js
 characterLConfidence: number;
+```
+
+### location
+
+The location of the character, as a [`Quadrilateral`]({{ site.dcv_react_native_api }}core/quadrilateral.html).
+
+```js
+location: Quadrilateral;
 ```
