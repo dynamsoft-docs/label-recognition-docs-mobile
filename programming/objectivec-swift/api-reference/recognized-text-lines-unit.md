@@ -100,7 +100,7 @@ Gets all the recognized text lines in an array of [`DSRecognizedTextLineElement`
 >
 >1. 
 ```objc
-- (NSArray<DSRecognizedTextLineElement*>*)getRecognizedTextLines;
+- (nullable NSArray<DSRecognizedTextLineElement*>*)getRecognizedTextLines;
 ```
 2. 
 ```swift

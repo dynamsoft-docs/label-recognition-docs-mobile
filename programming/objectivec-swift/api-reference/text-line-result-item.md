@@ -57,7 +57,7 @@ Returns the text content of the individual text line.
 ```
 2. 
 ```swift
-var text: String? { get }
+var text: String { get }
 ```
 
 ### location
@@ -74,7 +74,7 @@ It is used to get the location of the text line in the form of a [DSQuadrilatera
 ```
 2. 
 ```swift
-var location: Quadrilateral? { get }
+var location: Quadrilateral { get }
 ```
 
 ### confidence
@@ -121,7 +121,7 @@ The name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-l
 >
 >1. 
 ```objc
-@property (nonatomic, readonly, assign) NSString* specificationName;
+@property (nonatomic, readonly, copy) NSString* specificationName;
 ```
 2. 
 ```swift
@@ -142,5 +142,5 @@ The recognized raw text, excluding any concatenation separators.
 ```
 2. 
 ```swift
-var rawText: String? { get }
+var rawText: String { get }
 ```

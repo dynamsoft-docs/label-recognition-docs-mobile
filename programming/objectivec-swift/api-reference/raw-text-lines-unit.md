@@ -79,7 +79,7 @@ Gets a raw text line at the specified index.
 ```
 2. 
 ```swift
-func getRawTextLine(_ index: Int) -> DSRawTextLine?
+func getRawTextLine(_ index: Int) -> RawTextLine?
 ```
 
 **Parameters**
@@ -104,7 +104,7 @@ Gets all raw text lines of the unit.
 ```
 2. 
 ```swift
-func getRawTextLines() -> [DSRawTextLine]?
+func getRawTextLines() -> [RawTextLine]?
 ```
 
 **Return value**
@@ -168,7 +168,7 @@ Adds a raw text line to the unit.
 ```
 2. 
 ```swift
-func addRawTextLine(_ textline: DSRawTextLine, matrixToOriginalImage: CGAffineTransform) -> Int
+func add(_ textline: RawTextLine, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**
@@ -197,7 +197,7 @@ Sets the raw text line at the specified index.
 ```
 2. 
 ```swift
-func setRawTextLine(_ index: Int, element: DSRawTextLine, matrixToOriginalImage: CGAffineTransform) -> Int
+func setRawTextLine(_ index: Int, element: RawTextLine, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**

@@ -65,7 +65,7 @@ Get all the text lines in an array of [`DSLocalizedTextLineElement`](localized-t
 ```
 2. 
 ```swift
-func getLocalizedTextLines() -> [DSLocalizedTextLineElement]?
+func getLocalizedTextLines() -> [LocalizedTextLineElement]?
 ```
 
 **Return value**
@@ -107,7 +107,7 @@ Get the localized text line at the specified index in a [`LocalizedTextLineEleme
 ```
 2. 
 ```swift
-func getLocalizedTextLine(_ index: Int) -> DSLocalizedTextLineElement?
+func getLocalizedTextLine(_ index: Int) -> LocalizedTextLineElement?
 ```
 
 **Parameters**
@@ -175,7 +175,7 @@ Add a localized text line to the unit.
 ```
 2. 
 ```swift
-func addLocalizedTextLine(_ element: DSLocalizedTextLineElement, matrixToOriginalImage: CGAffineTransform) -> Int
+func addLocalizedTextLine(_ element: LocalizedTextLineElement, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**
@@ -204,7 +204,7 @@ Set a localized text line in the unit.
 ```
 2. 
 ```swift
-func setLocalizedTextLine(_ index: Int, element: DSLocalizedTextLineElement, matrixToOriginalImage: CGAffineTransform) -> Int
+func setLocalizedTextLine(_ index: Int, element: LocalizedTextLineElement, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**
@@ -233,7 +233,7 @@ Get all the auxiliary region elements in an array of [`AuxiliaryRegionElement`](
 ```
 2. 
 ```swift
-func getAuxiliaryRegionElements() -> [DSAuxiliaryRegionElement]?
+func getAuxiliaryRegionElements() -> [AuxiliaryRegionElement]?
 ```
 
 **Return value**
@@ -275,7 +275,7 @@ Get the auxiliary region element at the specified index.
 ```
 2. 
 ```swift
-func getAuxiliaryRegionElement(_ index: Int) -> DSAuxiliaryRegionElement?
+func getAuxiliaryRegionElement(_ index: Int) -> AuxiliaryRegionElement?
 ```
 
 **Parameters**
@@ -302,7 +302,7 @@ Set or replace the auxiliary region element at the specified index.
 ```
 2. 
 ```swift
-func setAuxiliaryRegionElement(_ index: Int, element: DSAuxiliaryRegionElement, matrixToOriginalImage: CGAffineTransform) -> Int
+func setAuxiliaryRegionElement(_ index: Int, element: AuxiliaryRegionElement, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**
@@ -332,7 +332,7 @@ Add a new auxiliary region element to this unit.
 ```
 2. 
 ```swift
-func addAuxiliaryRegionElement(_ element: DSAuxiliaryRegionElement, matrixToOriginalImage: CGAffineTransform) -> Int
+func addAuxiliaryRegionElement(_ element: AuxiliaryRegionElement, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**

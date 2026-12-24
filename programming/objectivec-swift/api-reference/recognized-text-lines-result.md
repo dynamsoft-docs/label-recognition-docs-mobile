@@ -57,7 +57,7 @@ All the text line result items that are recognized from the image in an array of
 >
 >1. 
 ```objc
-@property (nonatomic, nullable, readonly) NSArray<DSTextLineResultItem*>* items;
+@property (nonatomic, copy, nullable, readonly) NSArray<DSTextLineResultItem*>* items;
 ```
 2. 
 ```swift

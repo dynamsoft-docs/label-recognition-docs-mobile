@@ -47,7 +47,7 @@ An array of `BufferedCharacterItem` objects that represent the buffered characte
 >
 >1. 
 ```objc
-@property (nonatomic, readonly) NSArray<DSBufferedCharacterItem *> * items;
+@property (nonatomic, readonly, copy) NSArray<DSBufferedCharacterItem *> * items;
 ```
 2. 
 ```swift
@@ -64,7 +64,7 @@ An array of `CharacterCluster` objects that represent the clustered characters.
 >
 >1. 
 ```objc
-@property (nonatomic, readonly) NSArray<DSCharacterCluster *> * characterClusters;
+@property (nonatomic, readonly, copy) NSArray<DSCharacterCluster *> * characterClusters;
 ```
 2. 
 ```swift
