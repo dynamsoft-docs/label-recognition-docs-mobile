@@ -38,6 +38,7 @@ class RecognizedTextLineElement: RegionObjectElement
 | ------- | ----------- |
 | [`getText`](#gettext) | Returns the recognized text. |
 | [`setText`](#settext) | Sets the recognized text. |
+| [`setLocation`](#setlocation) | Sets the location of the text line. |
 | [`getRawText`](#getrawtext) | Returns the recognized raw text, excluding any concatenation separators. |
 | [`getConfidence`](#getconfidence) | Returns the confidence level of the recognized text. |
 | [`getCharacterResults`](#getcharacterresults) | Returns all the characters contained by the text line. |
@@ -75,20 +76,16 @@ Sets the recognized text.
 >
 >1. 
 ```objc
--(NSInteger)setText:(NSString *)text;
+-(void)setText:(NSString *)text;
 ```
 2. 
 ```swift
-func setText(_ text: String) -> Int
+func setText(_ text: String)
 ```
 
 **Parameter**
 
 `text`: The text.
-
-**Return value**
-
-Returns the `ErrorCode` if failed. Otherwise, returns 0.
 
 ### getRawText
 
@@ -146,7 +143,7 @@ Returns all the characters contained by the text line in an array of [`DSCharact
 ```
 2. 
 ```swift
-func getCharacterResults() -> [CharacterResult]
+func getCharacterResults() -> [CharacterResult]?
 ```
 
 **Return value**
@@ -194,3 +191,28 @@ func getSpecificationName() -> String
 **Return value**
 
 The name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `DSRecognizedTextLineElement`.
+
+### setLocation
+
+Sets the location of the text line.
+
+<div class="sample-code-prefix"></div>
+>- Objective-C
+>- Swift
+>
+>1. 
+```objc
+-(NSInteger)setLocation:(DSQuadrilateral *)location;
+```
+2. 
+```swift
+func setLocation(_ location: Quadrilateral) -> Int
+```
+
+**Parameter**
+
+`location`: The location of the text line.
+
+**Return value**
+
+Returns 0 if successful, otherwise an error code.

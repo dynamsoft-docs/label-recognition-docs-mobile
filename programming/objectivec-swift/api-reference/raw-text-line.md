@@ -81,20 +81,16 @@ Sets the recognized text.
 >
 >1. 
 ```objc
--(NSInteger)setText:(NSString *)text;
+-(void)setText:(NSString *)text;
 ```
 2. 
 ```swift
-func setText(_ text: String) -> Int
+func setText(_ text: String)
 ```
 
 **Parameter**
 
 `text`: The text.
-
-**Return value**
-
-Returns the `ErrorCode` if failed. Otherwise, returns 0.
 
 ### getConfidence
 
@@ -131,7 +127,7 @@ Returns all the characters contained by the textline in an array of [`DSCharacte
 ```
 2. 
 ```swift
-func getCharacterResults() -> [CharacterResult]
+func getCharacterResults() -> [CharacterResult]?
 ```
 
 **Return value**

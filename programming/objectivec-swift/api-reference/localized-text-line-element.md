@@ -33,33 +33,17 @@ class LocalizedTextLineElement: RegionObjectElement
 
 *Inheritance:* [DSRegionObjectElement]({{ site.dcv_ios_api }}core/intermediate-results/region-object-element.html) -> DSLocalizedTextLineElement
 
-## Properties
+## Methods
 
-| Property | Type | Description |
-| -------- | ---- | ----------- |
-| [`characterQuads`](#characterquads) | *NSArray<DSQuadrilateral \*> \** | The quadrilaterals of all characters in the text line. |
-| [`rowNumber`](#rownumber) | *NSInteger* | The row number of the text line. |
+| Methods | Description |
+| ------- | ----------- |
+| [`getCharacterQuads`](#getcharacterquads) | Returns the quadrilaterals of all characters in the text line. |
+| [`getRowNumber`](#getrownumber) | Returns the row number of the text line. |
+| [`setLocation`](#setlocation) | Sets the location of the text line. |
 
-### characterQuads
+### getCharacterQuads
 
-The quadrilaterals of all characters in the text line.
-
-<div class="sample-code-prefix"></div>
->- Objective-C
->- Swift
->
->1. 
-```objc
-@property (nonatomic, nullable, readonly) NSArray<DSQuadrilateral *>* characterQuads;
-```
-2. 
-```swift
-var characterQuads: [Quadrilateral]? { get }
-```
-
-### rowNumber
-
-The row number of the text line.
+Returns the quadrilaterals of all characters in the text line.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -67,9 +51,51 @@ The row number of the text line.
 >
 >1. 
 ```objc
-@property (nonatomic, assign, readonly) NSInteger rowNumber;
+- (nullable NSArray<DSQuadrilateral *> *)getCharacterQuads;
 ```
 2. 
 ```swift
-var rowNumber: Int { get }
+func getCharacterQuads() -> [Quadrilateral]?
 ```
+
+### getRowNumber
+
+Returns the row number of the text line.
+
+<div class="sample-code-prefix"></div>
+>- Objective-C
+>- Swift
+>
+>1. 
+```objc
+- (NSInteger)getRowNumber;
+```
+2. 
+```swift
+func getRowNumber() -> Int
+```
+
+### setLocation
+
+Sets the location of the text line.
+
+<div class="sample-code-prefix"></div>
+>- Objective-C
+>- Swift
+>
+>1. 
+```objc
+- (NSInteger)setLocation:(DSQuadrilateral *)location;
+```
+2. 
+```swift
+func setLocation(_ location: Quadrilateral) -> Int
+```
+
+**Parameters**
+
+`location`: The location of the text line.
+
+**Return Value**
+
+Returns 0 if successful, otherwise an error code.
