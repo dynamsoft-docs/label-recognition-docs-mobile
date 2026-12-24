@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: TextLineResultItem - Dynamsoft Capture Vision MAUI Edition
-description: The class TextLineResultItem of Dynamsoft Capture Vision MAUI edition represents a text line result item recognized by a document layout analysis engine.
+description: The class TextLineResultItem of Dynamsoft Capture Vision MAUI edition represents a single line of recognized text.
 keywords: Text line result item
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
@@ -33,7 +33,6 @@ public class TextLineResultItem : CapturedResultItem
 | [`Location`](#location) | *Quadrilateral* | Returns the location of the text line in the form of a quadrilateral. |
 | [`Confidence`](#confidence) | *int* | Returns the confidence of the text line recognition result. |
 | [`CharacterResults`](#characterresults) | *CharacterResult[]* | Get all the characters in the text line. Each character is represented by a [`CharacterResult`](character-result.html) object. |
-| [`SpecificationName`](#specificationname) | *String* | Returns the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`. |
 
 ### Text
 
@@ -65,12 +64,4 @@ Returns all the characters in the text line. Each character is represented by a 
 
 ```csharp
 CharacterResult[] CharacterResults { get; }
-```
-
-### SpecificationName
-
-Returns the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`.
-
-```csharp
-String SpecificationName { get; }
 ```

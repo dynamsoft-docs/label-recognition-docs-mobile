@@ -37,7 +37,6 @@ class RecognizedTextLinesUnit extends IntermediateResultUnit
 | [`removeAllRecognizedTextLines`](#removeallrecognizedtextlines) | Removes all the recognized text lines from this unit. |
 | [`removeRecognizedTextLine`](#removerecognizedtextline) | Removes the recognized text line at the specified index. |
 | [`setRecognizedTextLine(element, index, matrixToOriginalImage)`](#setrecognizedtextlineelement-index-matrixtooriginalimage) | Sets the recognized text line at the specified index. |
-| [`setRecognizedTextLine(element, matrixToOriginalImage)`](#setrecognizedtextlineelement-matrixtooriginalimage) | Sets the recognized text line at the specified index. |
 
 ### addRecognizedTextLine
 
@@ -134,26 +133,6 @@ int setRecognizedTextLine(RecognizedTextLineElement element, int index, Matrix m
 `element`: The [`RecognizedTextLineElement`](recognized-text-line-element.md) object to be set.
 
 `index`: The index of the recognized text line to set.
-
-`matrixToOriginalImage`: The matrix to the original image.
-
-**Return value**
-
-Returns the `ErrorCode` if failed. Otherwise, returns 0.
-
-### setRecognizedTextLine(element, matrixToOriginalImage)
-
-> This method is deprecated.
-
-Sets the recognized text line at the specified index in a [`RecognizedTextLineElement`](recognized-text-line-element.md) object.
-
-```java
-int setRecognizedTextLine(RecognizedTextLineElement element, Matrix matrixToOriginalImage);
-```
-
-**Parameters**
-
-`element`: The [`RecognizedTextLineElement`](recognized-text-line-element.md) object to be set.
 
 `matrixToOriginalImage`: The matrix to the original image.
 

@@ -46,7 +46,6 @@ class CharacterResult: NSObject
 | Methods | Description |
 | ------- | ----------- |
 | [`init`](#init) | Initializes a new instance of the `DSCharacterResult` class. |
-| [`initWithCharacterH`](#initwithcharacterh) | Initializes a new instance of the `DSCharacterResult` class. |
 
 ### characterH
 
@@ -62,7 +61,7 @@ The character with high confidence.
 ```
 2. 
 ```swift
-var characterH: unichar { get }
+var characterH: unichar { get set }
 ```
 
 ### characterM
@@ -79,7 +78,7 @@ The character with medium confidence.
 ```
 2. 
 ```swift
-var characterM: unichar { get }
+var characterM: unichar { get set }
 ```
 
 ### characterL
@@ -96,7 +95,7 @@ The character with low confidence.
 ```
 2. 
 ```swift
-var characterL: unichar { get }
+var characterL: unichar { get set }
 ```
 
 ### location
@@ -113,7 +112,7 @@ The location of the character in a quadrilateral shape.
 ```
 2. 
 ```swift
-var location: Quadrilateral? { get }
+var location: Quadrilateral? { get set }
 ```
 
 ### characterHConfidence
@@ -130,7 +129,7 @@ The confidence of the character with high confidence.
 ```
 2. 
 ```swift
-var characterHConfidence: Int { get }
+var characterHConfidence: Int { get set }
 ```
 
 ### characterMConfidence
@@ -147,7 +146,7 @@ The confidence of the character with medium confidence.
 ```
 2. 
 ```swift
-var characterMConfidence: Int { get }
+var characterMConfidence: Int { get set }
 ```
 
 ### characterLConfidence
@@ -164,7 +163,7 @@ The confidence of the character with low confidence.
 ```
 2. 
 ```swift
-var characterLConfidence: Int { get }
+var characterLConfidence: Int { get set }
 ```
 
 ### init
@@ -180,25 +179,4 @@ var characterLConfidence: Int { get }
 2. 
 ```swift
 init()
-```
-
-### initWithCharacterH
-
-<div class="sample-code-prefix"></div>
->- Objective-C
->- Swift
->
->1. 
-```objc
-- (instancetype)initWithCharacterH:(unichar)characterH
-                        characterM:(unichar)characterM
-                        characterL:(unichar)characterL
-              characterHConfidence:(NSInteger)characterHConfidence
-              characterMConfidence:(NSInteger)characterMConfidence
-              characterLConfidence:(NSInteger)characterLConfidence
-                          location:(DSQuadrilateral *)location;
-```
-2. 
-```swift
-init(characterH: unichar, characterM: unichar, characterL: unichar, characterHConfidence: Int, characterMConfidence: Int, characterLConfidence: Int, location: Quadrilateral)
 ```

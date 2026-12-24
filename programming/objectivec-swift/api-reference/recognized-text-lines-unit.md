@@ -43,7 +43,6 @@ class RecognizedTextLinesUnit: IntermediateResultUnit
 | [`removeAllRecognizedTextLines`](#removeallrecognizedtextlines) | Removes all the recognized text lines from this unit. |
 | [`removeRecognizedTextLine`](#removerecognizedtextline) | Removes the recognized text line at the specified index. |
 | [`setRecognizedTextLine(index, element, matrixToOriginalImage)`](#setrecognizedtextlineindex-element-matrixtooriginalimage) | Sets the recognized text line at the specified index. |
-| [`setRecognizedTextLine(element, matrixToOriginalImage)`](#setrecognizedtextlineelement-matrixtooriginalimage) | Sets the recognized text line at the specified index. |
 
 ### addRecognizedTextLine
 
@@ -72,23 +71,6 @@ func addRecognizedTextLine(_ element: RecognizedTextLineElement, matrixToOrigina
 **Return value**
 
 Returns the `ErrorCode` if failed. Otherwise, returns 0.
-
-### recognizedTextLines
-
-All the recognized text lines of this unit in an array of [`DSRecognizedTextLineElement`](recognized-text-line-element.md).
-
-<div class="sample-code-prefix"></div>
->- Objective-C
->- Swift
->
->1. 
-```objc
-@property (nonatomic, nullable, copy) NSArray<DSRecognizedTextLineElement*>* recognizedTextLines;
-```
-2. 
-```swift
-var recognizedTextLines: [RecognizedTextLineElement]? { get }
-```
 
 ### getRecognizedTextLines
 
@@ -221,36 +203,6 @@ func setRecognizedTextLine(_ index: Int, element: RecognizedTextLineElement, mat
 **Parameters**
 
 `index`: The index of the recognized text line to set.
-
-`element`: The [`DSRecognizedTextLineElement`](recognized-text-line-element.md) object to be set.
-
-`matrixToOriginalImage`: The matrix to transform the original image.
-
-**Return value**
-
-Returns the `ErrorCode` if failed. Otherwise, returns 0.
-
-### setRecognizedTextLine(element, matrixToOriginalImage)
-
-> This method is deprecated.
-
-Sets the text line at the specified index in a [`DSRecognizedTextLineElement`](recognized-text-line-element.md) object.
-
-<div class="sample-code-prefix"></div>
->- Objective-C
->- Swift
->
->1. 
-```objc
-- (NSInteger)setRecognizedTextLine:(DSRecognizedTextLineElement*)element
-    matrixToOriginalImage:(CGAffineTransform)matrixToOriginalImage;
-```
-2. 
-```swift
-func setRecognizedTextLine(_ element: RecognizedTextLineElement, matrixToOriginalImage: CGAffineTransform) -> Int
-```
-
-**Parameters**
 
 `element`: The [`DSRecognizedTextLineElement`](recognized-text-line-element.md) object to be set.
 
