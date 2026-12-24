@@ -12,7 +12,7 @@ permalink: /programming/objectivec-swift/upgrade.html
 
 ## From Version 2.x to 3.x
 
-Dynamsoft Label Recognizer SDK has been refactored to integrate with [`DynamsoftCaptureVision (DCV)`]({{ site.dcv_introduction }}){:target="_blank"} architecture. To upgrade from version 2.x or earlier to 3.x, we recommend you to follow the [User Guide](user-guide.md) and rewrite your code.
+Dynamsoft Label Recognizer SDK has been refactored to integrate with [`DynamsoftCaptureVision (DCV)`]({{ site.dcv_introduction }}){:target="_blank"} architecture. To upgrade from version 2.x or earlier to 3.x, we recommend you to follow the [HelloWorld samples](https://github.com/Dynamsoft/label-recognizer-mobile-samples/tree/master/ios/HelloWorld){:target="_blank"} and rewrite your code.
 
 ### Update the Libraries to 3.x Version
 
@@ -37,12 +37,12 @@ The Dynamsoft Label Recognizer SDK has been split into multiple libraries from t
    target '{Your project name}' do
       use_frameworks!
 
-     pod 'DynamsoftLabelRecognizerBundle','{version-number}'
+     pod 'DynamsoftLabelRecognizerBundle','3.2.3001'
 
    end
    ```
 
-    >Note: Please view [user guide](user-guide.md#add-the-xcframeworks-via-cocoapods) for the correct version number.
+    >Note: 3.2.3001 is the last version of `DynamsoftLabelRecognizerBundle`. Later versions are part of `DynamsoftCaptureVisionBundle`.
 
 ### Update the License Activation Code
 
@@ -133,7 +133,7 @@ The APIs for recognizing video frames have been adjusted as follows:
 | `DynamsoftLabelRecognizer.startScanning` | `DSCaptureVisionRouter.startCapturing` |
 | `DynamsoftLabelRecognizer.stopScanning` | `DSCaptureVisionRouter.stopCapturing` |
 | `DynamsoftLabelRecognizer.setLabelResultListener` | `DSCaptureVisionRouter.addResultReceiver` |
-| `protocol ImageSource` | `protocol DSImageSourceAdapter` |
+| `protocol ImageSource` | `class DSImageSourceAdapter` |
 | `protocol LabelResultListener` | `protocol DSCapturedResultReceiver` |
 | `class iDLRLineResult` | `class DSTextLineResultItem` |
 
@@ -177,7 +177,7 @@ The following properties are replaced by similar properties under `DSSimplifiedL
 
 | PublicRuntimeSettings Property | DSSimplifiedLabelRecognizerSettings Property | Template File Parameter |
 | ------------------------------- | ----------------------------------------- | ----------------------- |
-| `characterModelName` | [`characterModelName`]({{ site.dlr_ios_api }}simplified-label-recognizer-settings.html#charactermodelname) | [`DynamsoftLabelRecognizerTaskSetting.CharacterModelName`]({{ site.dcv_parameters_reference }}label-recognizer-task-settings/character-model-name.html?lproduct=dlr&repoType=core){:target="_blank"} |
+| `characterModelName` | [`characterModelName`]({{ site.dlr_ios_api }}simplified-label-recognizer-settings.html#charactermodelname) | [`TextLineSpecification.CharacterModelName`]({{ site.dcv_parameters_reference }}text-line-specification/character-model-name.html?lproduct=dlr&repoType=core){:target="_blank"} |
 | `maxThreadCount` | [`maxThreadsInOneTask`]({{ site.dlr_ios_api }}simplified-label-recognizer-settings.html#maxthreadsinonetask) | [`DynamsoftLabelRecognizerTaskSetting.MaxThreadsInOneTask`]({{ site.dcv_parameters_reference }}label-recognizer-task-settings/max-threads-in-one-task.html?lproduct=dlr&repoType=core){:target="_blank"} |
 
 | FurtherModes Property | DSSimplifiedLabelRecognizerSettings Property | Template File Parameter |

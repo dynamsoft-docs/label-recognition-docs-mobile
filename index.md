@@ -10,5 +10,5 @@ ignore: true
 
 # Dynamsoft Label Recognizer Mobile Editions
 
-- [Android Edition]({{ site.dlr_android }}){:target="_blank"}
-- [iOS Edition]({{ site.dlr_ios }}){:target="_blank"}
+- [Android Edition]({{ site.dlr_android_api }}label-recognizer-module.html){:target="_blank"}
+- [iOS Edition]({{ site.dlr_ios_api }}label-recognizer-module.html){:target="_blank"}

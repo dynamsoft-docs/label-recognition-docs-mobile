@@ -11,7 +11,7 @@ needGenerateH3Content: true
 
 ## From Version 2.x to 3.x
 
-Dynamsoft Label Recognizer SDK has been refactored to integrate with [`DynamsoftCaptureVision (DCV)`]({{ site.dcv_introduction }}){:target="_blank"} architecture. To upgrade from version 2.x or earlier to 3.x, we recommend you to follow the [User Guide](user-guide.md) and rewrite your code.
+Dynamsoft Label Recognizer SDK has been refactored to integrate with [`DynamsoftCaptureVision (DCV)`]({{ site.dcv_introduction }}){:target="_blank"} architecture. To upgrade from version 2.x or earlier to 3.x, we recommend you to follow the [HelloWorld samples](https://github.com/Dynamsoft/label-recognizer-mobile-samples/tree/master/android/HelloWorld){:target="_blank"} and rewrite your code.
 
 ### Update the Libraries to 3.x Version
 
@@ -40,11 +40,11 @@ The Dynamsoft Label Recognizer SDK has been split into multiple libraries from t
 
     ```groovy
     dependencies {
-       implementation 'com.dynamsoft:dynamsoftlabelrecognizerbundle:{version-number}'
+       implementation 'com.dynamsoft:dynamsoftlabelrecognizerbundle:3.2.3000'
     }
     ```
 
-    >Note: Please view [user guide](user-guide.md#add-the-libraries-via-maven) for the correct version number.
+    >Note: 3.2.3000 is the last version of `dynamsoftlabelrecognizerbundle`. Later versions are part of `com.dynamsoft:capturevisionbundle`.
 
 ### Update the License Activation Code
 
@@ -96,7 +96,7 @@ The APIs for recognizing video frames have been adjusted as follows:
 | `LabelRecognizer.startScanning` | `CaptureVisionRouter.startCapturing` |
 | `LabelRecognizer.stopScanning` | `CaptureVisionRouter.stopCapturing` |
 | `LabelRecognizer.setLabelResultListener` | `CaptureVisionRouter.addResultReceiver` |
-| `interface ImageSource` | `interface ImageSourceAdapter` |
+| `interface ImageSource` | `abstract class ImageSourceAdapter` |
 | `interface LabelResultListener` | `interface CapturedResultReceiver` |
 | `class DLRLineResult` | `class TextLineResultItem` |
 
@@ -140,7 +140,7 @@ The following properties are replaced by similar properties under `SimplifiedLab
 
 | PublicRuntimeSettings Property | SimplifiedLabelRecognizerSettings Property | Template File Parameter |
 | ------------------------------- | ----------------------------------------- | ----------------------- |
-| `characterModelName` | [`characterModelName`]({{ site.dlr_android_api }}simplified-label-recognizer-settings.html#charactermodelname) | [`LabelRecognizerTaskSetting.CharacterModelName`]({{ site.dcv_parameters_reference }}label-recognizer-task-settings/character-model-name.html?lproduct=dlr&repoType=core){:target="_blank"} |
+| `characterModelName` | [`characterModelName`]({{ site.dlr_android_api }}simplified-label-recognizer-settings.html#charactermodelname) | [`TextLineSpecification.CharacterModelName`]({{ site.dcv_parameters_reference }}text-line-specification/character-model-name.html?lproduct=dlr&repoType=core){:target="_blank"} |
 | `maxThreadCount` | [`maxThreadsInOneTask`]({{ site.dlr_android_api }}simplified-label-recognizer-settings.html#maxthreadsinonetask) | [`LabelRecognizerTaskSetting.MaxThreadsInOneTask`]({{ site.dcv_parameters_reference }}label-recognizer-task-settings/max-threads-in-one-task.html?lproduct=dlr&repoType=core){:target="_blank"} |
 
 | FurtherModes Property | SimplifiedLabelRecognizerSettings Property | Template File Parameter |
