@@ -25,8 +25,8 @@ class SimplifiedLabelRecognizerSettings
 | -------- | ----- | ----------- |
 | [`grayscaleTransformationModes`](#grayscaletransformationmodes) | *List\<EnumGrayscaleTransformationMode\>* | The grayscale transformation modes in an array of [`EnumGrayscaleTransformationMode`]({{ site.dcv_flutter_api}}core/enum/grayscale-transformation-mode.html). |
 | [`grayscaleEnhancementModes`](#grayscaleenhancementmodes) | *List\<EnumGrayscaleEnhancementMode\>* | The grayscale enhancement modes in an array of [`EnumGrayscaleEnhancementMode`]({{ site.dcv_flutter_api}}core/enum/grayscale-enhancement-mode.html). |
-| [`characterModelName`](#charactermodelname) | *String* | Specify a character model by its name. |
-| [`lineStringRegExPattern`](#linestringregexpattern) | *String* | The RegEx pattern of the text line string to filter out the unqualified results. |
+| [`characterModelName`](#charactermodelname) | *String?* | Specify a character model by its name. |
+| [`lineStringRegExPattern`](#linestringregexpattern) | *String?* | The RegEx pattern of the text line string to filter out the unqualified results. |
 | [`maxThreadsInOneTask`](#maxthreadsinonetask) | *int* | The maximum available threads count in one label recognition task. |
 | [`scaleDownThreshold`](#scaledownthreshold) | *int* | The threshold for image shrinking when dealing with large images. |
 
@@ -74,8 +74,6 @@ The RegEx pattern of the text line string to filter out the unqualified results.
 String? lineStringRegExPattern;
 ```
 
-**Remarks**
-
 ### maxThreadsInOneTask
 
 The maximum available threads count in one label recognition task.
@@ -83,8 +81,6 @@ The maximum available threads count in one label recognition task.
 ```dart
 int maxThreadsInOneTask;
 ```
-
-**Remarks**
 
 ### scaleDownThreshold
 
