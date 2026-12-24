@@ -33,6 +33,10 @@ This documentation covers Dynamsoft Label Recognizer in Dynamsoft Capture Vision
 **Core Concepts & Parameter Layer:**
 - Parameter & Architecture Reference: https://www.dynamsoft.com/capture-vision/docs/core/llms.txt
 
+**Other Label Recognizer Editions:**
+- Server Editions: https://www.dynamsoft.com/label-recognition/docs/server/llms.txt
+- Web Edition: https://www.dynamsoft.com/label-recognition/docs/web/llms.txt
+
 ## Pages
 
 {% for article in site.pages %}{% if article.title and article.url != '/search.html' %}{% unless article.ignore %}- [{{article.title}}](https://www.dynamsoft.com{{ article.url | relative_url | replace: '.html', '.md' }}): {{ article.description }}{% endunless %}{% endif %}
