@@ -16,7 +16,7 @@ The `LabelRecognizerModule` class defines general functions of the `DynamsoftLab
 
 *Namespace:* Dynamsoft.LabelRecognizer.Maui
 
-*Assembly:* Dynamsoft.LabelRecognizer.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 class LabelRecognizerModule

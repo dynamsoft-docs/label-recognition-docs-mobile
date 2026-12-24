@@ -17,7 +17,7 @@ The `TextLineResultItem` class represents a single text line result item recogni
 
 *Namespace:* Dynamsoft.LabelRecognizer.Maui
 
-*Assembly:* Dynamsoft.LabelRecognizer.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 public class TextLineResultItem : CapturedResultItem

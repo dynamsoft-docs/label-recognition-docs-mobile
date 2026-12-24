@@ -17,7 +17,7 @@ The `CharacterResult` class represents the result of a character recognition pro
 
 *Namespace:* Dynamsoft.LabelRecognizer.Maui
 
-*Assembly:* Dynamsoft.LabelRecognizer.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 class CharacterResult
