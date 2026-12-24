@@ -27,16 +27,16 @@ class BufferedCharacterItem
 
 | Method | Description |
 | ------ | ----------- |
-| [`getCharacter`](#getcharacter) | Gets the string that represents the character. |
+| [`getCharacter`](#getcharacter) | Gets the character. |
 | [`getImage`](#getimage) | Gets the image data of the buffered character. |
 | [`getFeatures`](#getfeatures) | Gets a `HashMap` that contains all buffered character features. The values of the dictionary are float type. |
 
 ### getCharacter
 
-Gets the string that represents the character.
+Gets the character.
 
 ```java
-String getCharacter();
+char getCharacter();
 ```
 
 ### getImage

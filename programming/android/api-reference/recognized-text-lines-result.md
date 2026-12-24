@@ -42,7 +42,7 @@ The following methods are inherited from [`CapturedResultBase`]({{ site.dcv_andr
 
 ### getItems
 
-Gets all the text line result(s) recognized from the image/frame in an array of [`DSTextLineResultItem`](text-line-result-item.md).
+Gets all the text line result(s) recognized from the image/frame in an array of [`TextLineResultItem`](text-line-result-item.md).
 
 ```java
 TextLineResultItem[] getItems();

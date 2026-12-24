@@ -193,12 +193,12 @@ init()
 - (instancetype)initWithCharacterH:(unichar)characterH
                         characterM:(unichar)characterM
                         characterL:(unichar)characterL
-              characterHConfidence:(DSQuadrilateral *)characterHConfidence
+              characterHConfidence:(NSInteger)characterHConfidence
               characterMConfidence:(NSInteger)characterMConfidence
               characterLConfidence:(NSInteger)characterLConfidence
-                          location:(NSInteger)location;
+                          location:(DSQuadrilateral *)location;
 ```
 2. 
 ```swift
-init(characterH: unichar, characterM: unichar, characterL: unichar, characterHConfidence: Int, characterMConfidence: Int, characterLConfidence: Int, location: Int)
+init(characterH: unichar, characterM: unichar, characterL: unichar, characterHConfidence: Int, characterMConfidence: Int, characterLConfidence: Int, location: Quadrilateral)
 ```

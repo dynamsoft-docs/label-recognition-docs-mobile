@@ -13,9 +13,9 @@ breadcrumbText: DSRawTextLine
 
 The `DSRawTextLine` class represents a text line in an image. It can be in one of the following states:
 
-- `TLS_LOCALIZED`: Localized but recognition not performed.
-- `TLS_RECOGNITION_FAILED`: Recognition failed.
-- `TLS_RECOGNIZED_SUCCESSFULLY`: Successfully recognized.
+- `DSRawTextLineStatusLocalized`: Localized but recognition not performed.
+- `DSRawTextLineStatusRecognitionFailed`: Recognition failed.
+- `DSRawTextLineStatusRecognitionSucceeded`: Successfully recognized.
 
 ## Definition
 
@@ -148,7 +148,7 @@ Sets the character results.
 >
 >1. 
 ```objc
--(NSInteger)setCharacterResults:(NSArray<DSCharacterResult*>*)characterResults
+-(NSInteger)setCharacterResults:(NSArray<DSCharacterResult*>*)characterResults;
 ```
 2. 
 ```swift

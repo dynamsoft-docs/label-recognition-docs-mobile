@@ -30,7 +30,7 @@ class LocalizedTextLinesUnit extends IntermediateResultUnit
 
 | Method | Description |
 | ------ | ----------- |
-| [`getLocalizedTextLine`](#getlocalizedtextlines) | Returns an array of `LocalizedTextLineElement` objects, each representing a localized text line. |
+| [`getLocalizedTextLines`](#getlocalizedtextlines) | Returns an array of `LocalizedTextLineElement` objects, each representing a localized text line. |
 | [`getCount`](#getcount) | Returns the number of text lines that are localized from the image. |
 | [`getLocalizedTextLine`](#getlocalizedtextline) | Returns the localized text line at the specified index in a [`LocalizedTextLineElement`](localized-text-line-element.md) object. |
 | [`removeAllLocalizedTextLines`](#removealllocalizedtextlines) | Removes all the localized text lines from the unit. |

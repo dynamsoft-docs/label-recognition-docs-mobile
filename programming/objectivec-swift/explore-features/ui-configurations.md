@@ -52,7 +52,7 @@ layer.visible = true;
 2. 
 ```swift
 // Get the layer first.
-layer = cameraView.getDrawingLayer(DrawingLayerId.DLR.rawValue)
+let layer = cameraView.getDrawingLayer(DrawingLayerId.DLR.rawValue)
 // Set the visible property to true or false to control the visibility.
 layer.visible = true
 ```
@@ -73,7 +73,7 @@ DSDrawingLayer *layer = [self.cameraView getDrawingLayer:DSDrawingLayerIdDLR];
 2. 
 ```swift
 // Get the layer first.
-layer = cameraView.getDrawingLayer(DrawingLayerId.DLR.rawValue)
+let layer = cameraView.getDrawingLayer(DrawingLayerId.DLR.rawValue)
 // Change the style of the layer.
 layer.setDefaultStyle(DrawingStyleId.blueStroke.rawValue)
 ```
@@ -96,7 +96,7 @@ NSInteger userDefinedStyle = [DSDrawingStyleManager createDrawingStyle:UIColor.b
 2. 
 ```swift
 // Get the layer first.
-layer = cameraView.getDrawingLayer(DrawingLayerId.DLR.rawValue)
+let layer = cameraView.getDrawingLayer(DrawingLayerId.DLR.rawValue)
 // Create a new DrawingStyle via the DrawingStyleManager.
 let styleID = DrawingStyleManager.createDrawingStyle(UIColor.red, strokeWidth: 1, fill: UIColor.init(red: 255, green: 0, blue: 0, alpha: 0.1), textColor: UIColor.red, font:UIFont.systemFont(ofSize: 1) )
 // Set the newly created DrawingStyle to the layer.
@@ -138,5 +138,5 @@ cameraView.torchButtonVisible = true
 2. 
 ```swift
 // You can change the position, size, and displayed image of the button.
-cameraView.setTorchButton(CGRect(x:50, y:50, width:50, height:50), torchOn:nil, torchOffImage:nil)
+cameraView.setTorchButton(CGRect(x:50, y:50, width:50, height:50), torchOnImage:nil, torchOffImage:nil)
 ```

@@ -45,7 +45,7 @@ class RecognizedTextLinesUnit: IntermediateResultUnit
 | [`setRecognizedTextLine(index, element, matrixToOriginalImage)`](#setrecognizedtextlineindex-element-matrixtooriginalimage) | Sets the recognized text line at the specified index. |
 | [`setRecognizedTextLine(element, matrixToOriginalImage)`](#setrecognizedtextlineelement-matrixtooriginalimage) | Sets the recognized text line at the specified index. |
 
-### AddRecognizedTextLine
+### addRecognizedTextLine
 
 Adds a recognized text line.
 

@@ -26,8 +26,8 @@ class SimplifiedLabelRecognizerSettings
 
 | Method               | Description |
 |----------------------|-------------|
-| [`toJSON`](#tojson) | Convert the current `SimplifiedLabelRecognizerSettings` object to a JSON string. |
-| [`fromJSON`](#fromjson) | Generate a `SimplifiedLabelRecognizerSettings` object from a JSON string. |
+| [`toJson`](#tojson) | Convert the current `SimplifiedLabelRecognizerSettings` object to a JSON string. |
+| [`fromJson`](#fromjson) | Generate a `SimplifiedLabelRecognizerSettings` object from a JSON string. |
 
 | Attribute | Type | Description |
 | --------- | ---- | ----------- |
@@ -38,24 +38,24 @@ class SimplifiedLabelRecognizerSettings
 | [`maxThreadsInOneTask`](#maxthreadsinonetask) | *int* | Set the maximum available threads count in one label recognition task. |
 | [`scaleDownThreshold`](#scaledownthreshold) | *int* | Set the threshold for image shrinking when dealing with large images. |
 
-### toJSON
+### toJson
 
 Transform the current `SimplifiedLabelRecognizerSettings` object to a JSON string.
 
 ```java
-String toJSON();
+String toJson();
 ```
 
 **Return Value**
 
 The string that is generated from the current `SimplifiedLabelRecognizerSettings` object.
 
-### fromJSON
+### fromJson
 
 Generate a `SimplifiedLabelRecognizerSettings` object from a JSON string.
 
 ```java
-static SimplifiedLabelRecognizerSettings fromJSON(String jsonString);
+static SimplifiedLabelRecognizerSettings fromJson(String jsonString);
 ```
 
 **Return Value**

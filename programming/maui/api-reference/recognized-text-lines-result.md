@@ -40,7 +40,7 @@ The following properties are inherited from [`CapturedResultBase`]({{ site.dcv_m
 
 ### Items
 
-Gets all the text line result(s) recognized from the image/frame in an array of [`DSTextLineResultItem`](text-line-result-item.md).
+Gets all the text line result(s) recognized from the image/frame in an array of [`TextLineResultItem`](text-line-result-item.md).
 
 ```csharp
 TextLineResultItem[]? Items { get; }

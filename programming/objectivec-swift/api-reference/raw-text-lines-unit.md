@@ -23,14 +23,14 @@ The `DSRawTextLinesUnit` class represents a unit which holds the raw text lines.
 >
 >1. 
 ```objc
-@interface DSLocalizedTextLinesUnit: DSIntermediateResultUnit
+@interface DSRawTextLinesUnit: DSIntermediateResultUnit
 ```
 2. 
 ```swift
-class LocalizedTextLinesUnit: IntermediateResultUnit
+class RawTextLinesUnit: IntermediateResultUnit
 ```
 
-*Inheritance:* [DSIntermediateResultUnit]({{ site.dcv_ios_api }}core/intermediate-results/intermediate-result-unit.html) -> DSLocalizedTextLinesUnit
+*Inheritance:* [DSIntermediateResultUnit]({{ site.dcv_ios_api }}core/intermediate-results/intermediate-result-unit.html) -> DSRawTextLinesUnit
 
 ## Methods
 
@@ -75,7 +75,7 @@ Gets a raw text line at the specified index.
 >
 >1. 
 ```objc
--(nullable DSRawTextLine)getRawTextLine:(NSInteger)index;
+-(nullable DSRawTextLine *)getRawTextLine:(NSInteger)index;
 ```
 2. 
 ```swift
@@ -197,7 +197,7 @@ Sets the raw text line at the specified index.
 ```
 2. 
 ```swift
-func setRawTextLine(_ index: Int, textline: DSRawTextLine, matrixToOriginalImage: CGAffineTransform) -> Int
+func setRawTextLine(_ index: Int, element: DSRawTextLine, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**

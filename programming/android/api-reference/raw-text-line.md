@@ -13,13 +13,13 @@ breadcrumbText: RawTextLine
 
 The `RawTextLine` class represents a text line in an image. It can be in one of the following states:
 
-- `TLS_LOCALIZED`: Localized but recognition not performed.
-- `TLS_RECOGNITION_FAILED`: Recognition failed.
-- `TLS_RECOGNIZED_SUCCESSFULLY`: Successfully recognized.
+- `RTLS_LOCALIZED`: Localized but recognition not performed.
+- `RTLS_RECOGNITION_FAILED`: Recognition failed.
+- `RTLS_RECOGNITION_SUCCEEDED`: Successfully recognized.
 
 ## Definition
 
-*Namespace:* com.dynamsoft.dlr
+*Namespace:* com.dynamsoft.dlr.intermediate_results
 
 *Assembly:* DynamsoftCaptureVisionBundle.aar
 
@@ -60,16 +60,12 @@ Returns the text of the text line.
 Sets the recognized text.
 
 ```java
-void setText(string text);
+void setText(String text);
 ```
 
 **Parameter**
 
 `text`: The text.
-
-**Return value**
-
-Returns the `ErrorCode` if failed. Otherwise, returns 0.
 
 ### getConfidence
 
@@ -200,7 +196,7 @@ Returns 0 if successful, otherwise an error code.
 Returns the status of the text line.
 
 ```java
-RawTextLineStatus getStatus();
+int getStatus();
 ```
 
 **Return value**

@@ -27,15 +27,15 @@ class CharacterCluster
 
 | Method | Description |
 | ------ | ----------- |
-| [`getCharacter`](#getcharacter) | Gets the string that represents the character. |
+| [`getCharacter`](#getcharacter) | Gets the character. |
 | [`getMean`](#getmean) | Gets the mean value of the character cluster, of type `BufferedCharacterItem`. |
 
 ### getCharacter
 
-Gets the string that represents the character.
+Gets the character.
 
 ```java
-String getCharacter();
+char getCharacter();
 ```
 
 ### getMean

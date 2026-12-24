@@ -31,15 +31,15 @@ class RecognizedTextLinesUnit extends IntermediateResultUnit
 | Method | Description |
 | ------ | ----------- |
 | [`addRecognizedTextLine`](#addrecognizedtextline) | Adds a recognized text line. |
-| [`getRecognizedTextLines`](#getrecognizedtextlines) | Get all the recognized text lines in an array of [`DSRecognizedTextLineElement`](recognized-text-line-element.md). |
+| [`getRecognizedTextLines`](#getrecognizedtextlines) | Get all the recognized text lines in an array of [`RecognizedTextLineElement`](recognized-text-line-element.md). |
 | [`getCount`](#getcount) | Returns the number of text lines in this unit. |
-| [`getRecognizedTextLine`](#getrecognizedtextline) | Returns the text line at the specified index in a [`DSRecognizedTextLineElement`](recognized-text-line-element.md) object. |
+| [`getRecognizedTextLine`](#getrecognizedtextline) | Returns the text line at the specified index in a [`RecognizedTextLineElement`](recognized-text-line-element.md) object. |
 | [`removeAllRecognizedTextLines`](#removeallrecognizedtextlines) | Removes all the recognized text lines from this unit. |
 | [`removeRecognizedTextLine`](#removerecognizedtextline) | Removes the recognized text line at the specified index. |
 | [`setRecognizedTextLine(index, element, matrixToOriginalImage)`](#setrecognizedtextlineindex-element-matrixtooriginalimage) | Sets the recognized text line at the specified index. |
 | [`setRecognizedTextLine(element, matrixToOriginalImage)`](#setrecognizedtextlineelement-matrixtooriginalimage) | Sets the recognized text line at the specified index. |
 
-### AddRecognizedTextLine
+### addRecognizedTextLine
 
 Adds a recognized text line.
 

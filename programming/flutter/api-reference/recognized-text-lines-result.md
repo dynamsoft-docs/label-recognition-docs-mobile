@@ -24,7 +24,7 @@ class RecognizedTextLinesResult extends CapturedResultBase
 
 | Property | Types | Description |
 | -------- | ----- | ----------- |
-| [`getItems`](#getitems) | *List\<TextLineResultItem\>* | The text line result(s) recognized from the image/frame in an array of [`TextLineResultItem`](text-line-result-item.md). |
+| [`items`](#items) | *List\<TextLineResultItem\>* | The text line result(s) recognized from the image/frame in an array of [`TextLineResultItem`](text-line-result-item.md). |
 
 The following properties are inherited from [`CapturedResultBase`]({{ site.dcv_flutter_api }}core/captured-result-base.html):
 
@@ -35,7 +35,7 @@ The following properties are inherited from [`CapturedResultBase`]({{ site.dcv_f
 | [`errorCode`]({{ site.dcv_flutter_api }}core/captured-result-base.html#errorcode) | *int* | The error code of this result. |
 | [`errorMessage`]({{ site.dcv_flutter_api }}core/captured-result-base.html#errormessage) | *String* | The error message of this result. |
 
-### getItems
+### items
 
 The text line result(s) recognized from the image/frame in an array of [`TextLineResultItem`](text-line-result-item.md).
 

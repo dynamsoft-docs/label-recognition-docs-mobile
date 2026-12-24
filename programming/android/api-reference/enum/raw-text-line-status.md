@@ -24,5 +24,5 @@ public @interface EnumRawTextLineStatus {
     public static final int RTLS_RECOGNITION_FAILED = 1;
     /** Successfully recognized. */
     public static final int RTLS_RECOGNITION_SUCCEEDED = 2;
-} EnumRawTextLineStatus;
+}
 ```

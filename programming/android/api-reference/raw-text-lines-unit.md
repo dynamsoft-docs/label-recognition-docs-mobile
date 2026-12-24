@@ -15,15 +15,15 @@ The `RawTextLinesUnit` class represents a unit which holds the raw text lines.
 
 ## Definition
 
-*Namespace:* com.dynamsoft.dlr
+*Namespace:* com.dynamsoft.dlr.intermediate_results
 
 *Assembly:* DynamsoftCaptureVisionBundle.aar
 
 ```java
-class RawTextLine
+class RawTextLinesUnit extends IntermediateResultUnit
 ```
 
-*Inheritance:* [IntermediateResultUnit]({{ site.dcv_android_api }}core/intermediate-results/intermediate-result-unit.html) -> RecognizedTextLinesUnit
+*Inheritance:* [IntermediateResultUnit]({{ site.dcv_android_api }}core/intermediate-results/intermediate-result-unit.html) -> RawTextLinesUnit
 
 ## Methods
 

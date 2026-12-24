@@ -66,7 +66,7 @@ char getCharacterH();
 Sets the highest confidence character recognized.
 
 ```java
-setCharacterH(char characterH);
+void setCharacterH(char characterH);
 ```
 
 ### getCharacterM
@@ -82,7 +82,7 @@ char getCharacterM();
 Sets the medium confidence character recognized.
 
 ```java
-setCharacterM(char characterM);
+void setCharacterM(char characterM);
 ```
 
 ### getCharacterL
@@ -98,7 +98,7 @@ char getCharacterL();
 Sets the lowest confidence character recognized.
 
 ```java
-setCharacterL(char characterL);
+void setCharacterL(char characterL);
 ```
 
 ### getLocation
@@ -114,7 +114,7 @@ Quadrilateral getLocation();
 Sets the location of the recognized character within the image.
 
 ```java
-setLocation(Quadrilateral location);
+void setLocation(Quadrilateral location);
 ```
 
 ### getCharacterHConfidence
@@ -130,7 +130,7 @@ int getCharacterHConfidence();
 Sets the confidence score for the highest confidence character.
 
 ```java
-setCharacterHConfidence(int characterHConfidence);
+void setCharacterHConfidence(int characterHConfidence);
 ```
 
 ### getCharacterMConfidence
@@ -138,7 +138,7 @@ setCharacterHConfidence(int characterHConfidence);
 Returns the confidence score for the medium confidence character.
 
 ```java
-int characterMConfidence();
+int getCharacterMConfidence();
 ```
 
 ### setCharacterMConfidence
@@ -146,7 +146,7 @@ int characterMConfidence();
 Sets the confidence score for the medium confidence character.
 
 ```java
-setCharacterMConfidence(int characterMConfidence);
+void setCharacterMConfidence(int characterMConfidence);
 ```
 
 ### getCharacterLConfidence
@@ -154,7 +154,7 @@ setCharacterMConfidence(int characterMConfidence);
 Returns the confidence score for the lowest confidence character.
 
 ```java
-int characterLConfidence();
+int getCharacterLConfidence();
 ```
 
 ### setCharacterLConfidence
@@ -162,5 +162,5 @@ int characterLConfidence();
 Sets the confidence score for the lowest confidence character.
 
 ```java
-setCharacterLConfidence(int characterLConfidence);
+void setCharacterLConfidence(int characterLConfidence);
 ```
