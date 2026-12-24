@@ -31,7 +31,7 @@ class SimplifiedLabelRecognizerSettings
 
 | Attribute | Type | Description |
 | --------- | ---- | ----------- |
-| [`grayscaleTransformationModes`](#grayscaletransformationmodes) | *EnumGrayscaleTransformationMode[]* | Set the grayscale transformation modes with an array of enumeration [`GrayscaleTransformationMode`]({{ site.dcv_enumerations}}core/grayscale-transformation-mode.html). |
+| [`grayscaleTransformationModes`](#grayscaletransformationmodes) | *EnumGrayscaleTransformationMode[]* | Set the grayscale transformation modes with an array of enumeration [`GrayscaleTransformationMode`]({{ site.dcv_android_api }}core/enum/grayscale-transformation-mode.html). |
 | [`grayscaleEnhancementModes`](#grayscaleenhancementmodes) | *EnumGrayscaleEnhancementMode[]* | Set the grayscale enhancement modes with an array of enumeration [`GrayscaleEnhancementMode`]({{ site.dcv_android_api }}core/enum/grayscale-enhancement-mode.html). |
 | [`characterModelName`](#charactermodelname) | *String* | Specify a character model by its name. |
 | [`lineStringRegExPattern`](#linestringregexpattern) | *String* | Set the RegEx pattern of the text line string to filter out the unqualified results. |
@@ -64,7 +64,7 @@ The generated `SimplifiedLabelRecognizerSettings` object.
 
 ### grayscaleTransformationModes
 
-Set the grayscale transformation modes with an array of enumeration [`GrayscaleTransformationMode`]({{ site.dcv_enumerations}}core/grayscale-transformation-mode.html).
+Set the grayscale transformation modes with an array of enumeration [`GrayscaleTransformationMode`]({{ site.dcv_android_api }}core/enum/grayscale-transformation-mode.html).
 
 ```java
 int[] grayscaleTransformationModes;

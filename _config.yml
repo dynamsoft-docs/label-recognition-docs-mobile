@@ -2,7 +2,7 @@ repositoryUrl: https://github.com/dynamsoft-docs/label-recognition-docs-mobile/b
 repository: Dynamsoft-Docs/label-recognition-docs-mobile
 docFullPath: https://www.dynamsoft.com/label-recognition/docs/mobile/
 firstLevelUrl: /label-recognition/docs/mobile/
-docHomePage: /label-recognition/docs/mobile/introduction/
+docHomePage: /label-recognition/docs/mobile/
 needSearchIndex: true
 searchNeedFilter: true
 
@@ -78,22 +78,22 @@ defaults:
       path: "programming-old/android"
     values:
       docRootName: "Label Recognizer Android Edition"
-      docHomePage: "/label-recognition/docs/mobile/programming/android/"
+      docHomePage: "/label-recognition/docs/mobile/"
   - scope:
       path: "programming-old/objectivec-swift"
     values:
       docRootName: "Label Recognizer iOS Edition"
-      docHomePage: "/label-recognition/docs/mobile/programming/objectivec-swift/"
+      docHomePage: "/label-recognition/docs/mobile/"
   - scope:
       path: "programming/android"
     values:
       docRootName: "Label Recognizer Android Edition"
-      docHomePage: "/label-recognition/docs/mobile/programming/android/"
+      docHomePage: "/label-recognition/docs/mobile/"
   - scope:
       path: "programming/objectivec-swift"
     values:
       docRootName: "Label Recognizer iOS Edition"
-      docHomePage: "/label-recognition/docs/mobile/programming/objectivec-swift/"
+      docHomePage: "/label-recognition/docs/mobile/"
   - scope:
       path: "Hide_Tree_Page.html"
     values:

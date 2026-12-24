@@ -34,7 +34,7 @@ class SimplifiedLabelRecognizerSettings: NSObject
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`grayscaleTransformationModes`](#grayscaletransformationmodes) | *NSArray<DSGrayscaleTransformationMode \*> \** | Set the grayscale transformation modes with an array of enumeration [`GrayscaleTransformationMode`]({{ site.dcv_enumerations}}core/grayscale-transformation-mode.html). |
+| [`grayscaleTransformationModes`](#grayscaletransformationmodes) | *NSArray<DSGrayscaleTransformationMode \*> \** | Set the grayscale transformation modes with an array of enumeration [`GrayscaleTransformationMode`]({{ site.dcv_ios_api }}core/enum/grayscale-transformation-mode.html). |
 | [`grayscaleEnhancementModes`](#grayscaleenhancementmodes) | *NSArray<DSGrayscaleEnhancementMode \*> \** | Set the grayscale enhancement modes with an array of enumeration [`GrayscaleEnhancementMode`]({{ site.dcv_ios_api }}core/enum/grayscale-enhancement-mode.html). |
 | [`characterModelName`](#charactermodelname) | *NSString \** | Specify a character model by its name. |
 | [`lineStringRegExPattern`](#linestringregexpattern) | *NSString \** | Set the RegEx pattern of the text line string to filter out the unqualified results. |
@@ -43,7 +43,7 @@ class SimplifiedLabelRecognizerSettings: NSObject
 
 ### grayscaleTransformationModes
 
-Set the grayscale transformation modes with an array of enumeration [`GrayscaleTransformationMode`]({{ site.dcv_enumerations}}core/grayscale-transformation-mode.html).
+Set the grayscale transformation modes with an array of enumeration [`GrayscaleTransformationMode`]({{ site.dcv_ios_api }}core/enum/grayscale-transformation-mode.html).
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
