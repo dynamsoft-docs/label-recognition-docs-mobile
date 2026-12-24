@@ -32,15 +32,16 @@ class LocalizedTextLineElement extends RegionObjectElement
 | ------ | ----------- |
 | [`getCharacterQuads`](#getcharacterquads) | Returns the `Quadrilaterals` for each character in the text line. |
 | [`getRowNumber`](#getrownumber) | Returns the row number of the text line, starting from 1. |
+| [`setLocation`](#setlocation) | Sets the location of the text line. |
 
 The following methods are inherited from the `RegionObjectElement` class:
 
 | Method | Description |
 |------- |-------------|
 | [`getLocation`]({{ site.dcv_android_api }}core/intermediate-results/region-object-element.html#getlocation) | Returns the location of the region object, represented as a quadrilateral. |
-| [`setLocation`]({{ site.dcv_android_api }}core/intermediate-results/region-object-element.html#setlocation) | Sets the location of the region object. |
 | [`getReferencedElement`]({{ site.dcv_android_api }}core/intermediate-results/region-object-element.html#getreferencedelement) | Returns the referenced element that supports the capturing of this element. |
-| [`getRegionObjectElementType`]({{ site.dcv_android_api }}core/intermediate-results/region-object-element.html#getregionobjectelementtype) | Returns the type of the region object element, defined by the enumeration [`EnumRegionObjectElementType`]({{ site.dcv_android_api }}core/enum/region-object-element-type.html). |
+| [`getType`]({{ site.dcv_android_api }}core/intermediate-results/region-object-element.html#gettype) | Returns the type of the region object element, defined by the enumeration [`EnumRegionObjectElementType`]({{ site.dcv_android_api }}core/enum/region-object-element-type.html). |
+| [`getImageData`]({{ site.dcv_android_api }}core/intermediate-results/region-object-element.html#getimagedata) | Returns the original image that produces this element. |
 
 
 
@@ -67,3 +68,19 @@ int getRowNumber()
 **Return value**
 
 The row number of the text line.
+
+### setLocation
+
+Sets the location of the text line.
+
+```java
+int setLocation(Quadrilateral location)
+```
+
+**Parameters**
+
+`location`: The location of the text line, represented as a [`Quadrilateral`]({{ site.dcv_android_api }}core/basic-structures/quadrilateral.html).
+
+**Return value**
+
+Returns 0 if successful, otherwise an error code.

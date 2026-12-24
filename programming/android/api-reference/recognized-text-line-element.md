@@ -37,6 +37,16 @@ class RecognizedTextLineElement extends RegionObjectElement
 | [`setText`](#settext) | Sets the recognized text of the line. |
 | [`getSpecificationName`](#getspecificationname) | Returns the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `RecognizedTextLineElement`. |
 | [`getRawText`](#getrawtext) | Returns the recognized raw text, excluding any concatenation separators. |
+| [`setLocation`](#setlocation) | Sets the location of the text line. |
+
+The following methods are inherited from [`RegionObjectElement`]({{ site.dcv_android_api }}core/intermediate-results/region-object-element.html).
+
+| Method | Description |
+| ------ | ----------- |
+| [`getLocation`]({{ site.dcv_android_api }}core/intermediate-results/region-object-element.html#getlocation) | Returns the location of the region object, represented as a quadrilateral. |
+| [`getReferencedElement`]({{ site.dcv_android_api }}core/intermediate-results/region-object-element.html#getreferencedelement) | Returns the referenced element that supports the capturing of this element. |
+| [`getType`]({{ site.dcv_android_api }}core/intermediate-results/region-object-element.html#gettype) | Returns the type of the region object element, defined by the enumeration [`EnumRegionObjectElementType`]({{ site.dcv_android_api }}core/enum/region-object-element-type.html). |
+| [`getImageData`]({{ site.dcv_android_api }}core/intermediate-results/region-object-element.html#getimagedata) | Returns the original image that produces this element. |
 
 ### getText
 
@@ -121,3 +131,19 @@ String getRawText();
 **Return value**
 
 The recognized raw text, excluding any concatenation separators.
+
+### setLocation
+
+Sets the location of the text line.
+
+```java
+int setLocation(Quadrilateral location)
+```
+
+**Parameters**
+
+`location`: The location of the text line, represented as a [`Quadrilateral`]({{ site.dcv_android_api }}core/basic-structures/quadrilateral.html).
+
+**Return value**
+
+Returns 0 if successful, otherwise an error code.
