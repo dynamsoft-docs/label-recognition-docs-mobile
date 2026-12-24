@@ -44,7 +44,7 @@ class LocalizedTextLinesUnit: IntermediateResultUnit
 | [`addLocalizedTextLine`](#addlocalizedtextline) | Add a localized text line to this unit. |
 | [`setLocalizedTextLine`](#setlocalizedtextline) | Set the localized text line at the specified index in a [`LocalizedTextLineElement`](localized-text-line-element.md) object. |
 | [`getAuxiliaryRegionElements`](#getauxiliaryregionelements) | Get all the auxiliary region elements in an array of [`AuxiliaryRegionElement`]({{ site.dcv_ios_api }}core/intermediate-results/auxiliary-region-element.html). |
-| [`getAuxiliaryRegionElementsCount`](#getauxiliaryelementscount) | Get the number of auxiliary region elements in this unit. |
+| [`getAuxiliaryRegionElementsCount`](#getauxiliaryregionelementscount) | Get the number of auxiliary region elements in this unit. |
 | [`getAuxiliaryRegionElement`](#getauxiliaryregionelement) | Get the auxiliary region element at the specified index. |
 | [`setAuxiliaryRegionElement`](#setauxiliaryregionelement) | Set or replace the auxiliary region element at the specified index. |
 | [`addAuxiliaryRegionElement`](#addauxiliaryregionelement) | Add a new auxiliary region element to this unit. |

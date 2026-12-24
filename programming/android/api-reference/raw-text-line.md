@@ -35,7 +35,7 @@ class RawTextLine
 | [`setText`](#settext) | Sets the recognized text. |
 | [`getConfidence`](#getconfidence) | Returns the confidence level of the recognized text. |
 | [`getCharacterResults`](#getcharacterresults) | Returns all the characters contained by the textline. |
-| [`setCharacterResults`](#getcharacterresults) | Sets the character results. |
+| [`setCharacterResults`](#setcharacterresults) | Sets the character results. |
 | [`getRowNumber`](#getrownumber) | Returns the row number of the text line within the image. |
 | [`setRowNumber`](#setrownumber) | Sets the row number of the text line within the image. |
 | [`getSpecificationName`](#getspecificationname) | Get the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`. |

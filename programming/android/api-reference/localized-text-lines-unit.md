@@ -38,7 +38,7 @@ class LocalizedTextLinesUnit extends IntermediateResultUnit
 | [`addLocalizedTextLine`](#addlocalizedtextline) | Adds a [`LocalizedTextLineElement`](localized-text-line-element.md) to the unit. |
 | [`setLocalizedTextLine`](#setlocalizedtextline) | Sets the [`LocalizedTextLineElement`](localized-text-line-element.md) at the specified index. |
 | [`getAuxiliaryRegionElements`](#getauxiliaryregionelements) | Returns an array of [`AuxiliaryRegionElement`]({{ site.dcv_android_api }}core/intermediate-results/auxiliary-region-element.html) objects. |
-| [`getAuxiliaryRegionElementsCount`](#getauxiliaryregionElementscount) | Returns the number of auxiliary region elements in this unit. |
+| [`getAuxiliaryRegionElementsCount`](#getauxiliaryregionelementscount) | Returns the number of auxiliary region elements in this unit. |
 | [`getAuxiliaryRegionElement`](#getauxiliaryregionelement) | Returns the auxiliary region element at the specified index. |
 | [`setAuxiliaryRegionElement`](#setauxiliaryregionelement) | Sets or replaces the auxiliary region element at the specified index. |
 | [`addAuxiliaryRegionElement`](#addauxiliaryregionelement) | Adds a new auxiliary region element to this unit. |
