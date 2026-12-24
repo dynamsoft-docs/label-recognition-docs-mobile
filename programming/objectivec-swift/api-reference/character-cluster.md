@@ -9,7 +9,7 @@ noTitleIndex: true
 breadcrumbText: DSCharacterCluster
 ---
 
-# CharacterCluster
+# DSCharacterCluster
 
 The `DSCharacterCluster` class represents the character clustering result. Each `DSCharacterCluster` object records the character info with its mean value.
 

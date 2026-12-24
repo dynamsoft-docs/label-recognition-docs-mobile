@@ -35,7 +35,7 @@ class RecognizedTextLineElement extends RegionObjectElement
 | [`getCharacterResults`](#getcharacterresults) | Returns all the results for individual characters within the text line. |
 | [`getRowNumber`](#getrownumber) | Returns the row number of the text line, starting from 1. |
 | [`setText`](#settext) | Sets the recognized text of the line. |
-| [`getSpecificationName`](#getspecificationname) | Returns the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`. |
+| [`getSpecificationName`](#getspecificationname) | Returns the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `RecognizedTextLineElement`. |
 | [`getRawText`](#getrawtext) | Returns the recognized raw text, excluding any concatenation separators. |
 
 ### getText
@@ -100,7 +100,7 @@ void setText(String text);
 
 ### getSpecificationName
 
-Returns the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`.
+Returns the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `RecognizedTextLineElement`.
 
 ```java
 String getSpecificationName();
@@ -108,7 +108,7 @@ String getSpecificationName();
 
 **Return value**
 
-The name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`.
+The name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `RecognizedTextLineElement`.
 
 ### getRawText
 

@@ -40,9 +40,9 @@ class RecognizedTextLineElement: RegionObjectElement
 | [`setText`](#settext) | Sets the recognized text. |
 | [`getRawText`](#getrawtext) | Returns the recognized raw text, excluding any concatenation separators. |
 | [`getConfidence`](#getconfidence) | Returns the confidence level of the recognized text. |
-| [`getCharacterResults`](#getcharacterresults) | Returns all the characters contained by the textline. |
+| [`getCharacterResults`](#getcharacterresults) | Returns all the characters contained by the text line. |
 | [`getRowNumber`](#getrownumber) | Returns the row number of the text line within the image. |
-| [`getSpecificationName`](#getspecificationname) | Returns the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`. |
+| [`getSpecificationName`](#getspecificationname) | Returns the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `DSRecognizedTextLineElement`. |
 
 ### getText
 
@@ -134,7 +134,7 @@ Returns the confidence level of the text line.
 
 ### getCharacterResults
 
-Returns all the characters contained by the textline in an array of [`DSCharacterResult`](character-result.md).
+Returns all the characters contained by the text line in an array of [`DSCharacterResult`](character-result.md).
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -151,7 +151,7 @@ func getCharacterResults() -> [CharacterResult]
 
 **Return value**
 
-Returns all the characters contained by the textline in an array of [`DSCharacterResult`](character-result.md).
+Returns all the characters contained by the text line in an array of [`DSCharacterResult`](character-result.md).
 
 ### getRowNumber
 
@@ -176,7 +176,7 @@ Returns the row number of the text line within the image.
 
 ### getSpecificationName
 
-Get the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`.
+Get the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `DSRecognizedTextLineElement`.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -193,4 +193,4 @@ func getSpecificationName() -> String
 
 **Return value**
 
-The name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`.
+The name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `DSRecognizedTextLineElement`.

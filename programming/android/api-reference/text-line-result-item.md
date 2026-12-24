@@ -82,7 +82,7 @@ CharacterResult[] getCharacterResults();
 
 **Return value**
 
-An array of [`CharacterResult`](character-result.md) contains all the characters.
+An array of [`CharacterResult`](character-result.md) that contains all the characters.
 
 ### getSpecificationName
 

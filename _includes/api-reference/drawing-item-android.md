@@ -13,7 +13,7 @@ public int getDrawingStyleId();
 
 **Return Value**
 
-An int value that representing the style ID.
+An int value representing the style ID.
 
 **Code Snippet**
 
@@ -33,7 +33,7 @@ public void setDrawingStyleId(int style);
 
 **Parameters**
 
-`style`: An int value that representing the style ID.
+`style`: An int value representing the style ID.
 
 **Code Snippet**
 
@@ -78,7 +78,7 @@ public void setState(EnumDrawingItemState state);
 **Code Snippet**
 
 ```java
-drawingItem.setState(EnumDrawingItemState.DIS_SELECTED)
+drawingItem.setState(EnumDrawingItemState.DIS_SELECTED);
 ```
 
 &nbsp;

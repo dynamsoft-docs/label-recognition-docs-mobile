@@ -32,7 +32,7 @@ interface CharacterResult
 | [`characterMConfidence`](#charactermconfidence) | *number* | The confidence score for the medium confidence character. |
 | [`characterLConfidence`](#characterlconfidence) | *number* | The confidence score for the lowest confidence character. |
 
-### CharacterH
+### characterH
 
 The character with the highest confidence.
 
@@ -40,7 +40,7 @@ The character with the highest confidence.
 characterH: string;
 ```
 
-### CharacterM
+### characterM
 
 The character with medium confidence.
 
@@ -48,7 +48,7 @@ The character with medium confidence.
 characterM: string;
 ```
 
-### CharacterL
+### characterL
 
 The character with the lowest confidence.
 
@@ -56,7 +56,7 @@ The character with the lowest confidence.
 characterL: string;
 ```
 
-### CharacterHConfidence
+### characterHConfidence
 
 The confidence score for the highest confidence character.
 
@@ -64,7 +64,7 @@ The confidence score for the highest confidence character.
 characterHConfidence: number;
 ```
 
-### CharacterMConfidence
+### characterMConfidence
 
 The confidence score for the medium confidence character.
 
@@ -72,7 +72,7 @@ The confidence score for the medium confidence character.
 characterMConfidence: number;
 ```
 
-### CharacterLConfidence
+### characterLConfidence
 
 The confidence score for the lowest confidence character.
 
