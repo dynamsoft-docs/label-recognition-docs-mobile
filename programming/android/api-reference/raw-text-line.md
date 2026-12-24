@@ -38,8 +38,8 @@ class RawTextLine
 | [`setCharacterResults`](#setcharacterresults) | Sets the character results. |
 | [`getRowNumber`](#getrownumber) | Returns the row number of the text line within the image. |
 | [`setRowNumber`](#setrownumber) | Sets the row number of the text line within the image. |
-| [`getSpecificationName`](#getspecificationname) | Get the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`. |
-| [`setSpecificationName`](#setspecificationname) | Sets the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`. |
+| [`getSpecificationName`](#getspecificationname) | Get the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `RawTextLine`. |
+| [`setSpecificationName`](#setspecificationname) | Sets the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `RawTextLine`. |
 | [`getLocation`](#getlocation) | Returns the location of the text line. |
 | [`setLocation`](#setlocation) | Sets the location of the text line. |
 
@@ -137,7 +137,7 @@ Returns 0 if successful, otherwise an error code.
 
 ### getSpecificationName
 
-Returns the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`.
+Returns the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `RawTextLine`.
 
 ```java
 String getSpecificationName();
@@ -145,11 +145,11 @@ String getSpecificationName();
 
 **Return value**
 
-The name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`.
+The name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `RawTextLine`.
 
 ### setSpecificationName
 
-Sets the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`.
+Sets the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `RawTextLine`.
 
 ```java
 int setSpecificationName(String specificationName);
@@ -157,7 +157,7 @@ int setSpecificationName(String specificationName);
 
 **Parameter**
 
-`specificationName`: The name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`.
+`specificationName`: The name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `RawTextLine`.
 
 **Return value**
 
