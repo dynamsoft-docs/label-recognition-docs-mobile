@@ -1,8 +1,8 @@
 ---
 layout: default-layout
 title: DSRawTextLine - Dynamsoft Label Recognizer iOS Edition
-description: The class DSRawTextLine of Dynamsoft Label Recognizer iOS edition represents a unit which holds the raw text lines.
-keywords: raw text lines unit, intermediate result unit
+description: The class DSRawTextLine of Dynamsoft Label Recognizer iOS edition represents a raw text line.
+keywords: raw text line
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true
@@ -42,7 +42,7 @@ class RawTextLine: NSObject
 | [`setText`](#settext) | Sets the recognized text. |
 | [`getConfidence`](#getconfidence) | Returns the confidence level of the recognized text. |
 | [`getCharacterResults`](#getcharacterresults) | Returns all the characters contained by the textline. |
-| [`setCharacterResults`](#setcharacterresults) | Sets the characters results. |
+| [`setCharacterResults`](#setcharacterresults) | Sets the character results. |
 | [`getRowNumber`](#getrownumber) | Returns the row number of the text line within the image. |
 | [`setRowNumber`](#setrownumber) | Sets the row number of the text line within the image. |
 | [`getSpecificationName`](#getspecificationname) | Get the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`. |
@@ -73,7 +73,7 @@ Returns the text of the text line.
 
 ### setText
 
-Returns the recognized text.
+Sets the recognized text.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -140,7 +140,7 @@ Returns all the characters contained by the textline in an array of [`DSCharacte
 
 ### setCharacterResults
 
-Sets the characters results.
+Sets the character results.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -161,7 +161,7 @@ func setCharacterResults(_ characterResults: [CharacterResult]) -> Int
 
 **Return value**
 
-Returns 0 if success, otherwise an error code.
+Returns 0 if successful, otherwise an error code.
 
 ### getRowNumber
 
@@ -207,7 +207,7 @@ func setRowNumber(_ rowNumber: Int) -> Int
 
 **Return value**
 
-Returns 0 if success, otherwise an error code.
+Returns 0 if successful, otherwise an error code.
 
 ### getSpecificationName
 
@@ -253,7 +253,7 @@ func setSpecificationName(_ specificationName: String) -> Int
 
 **Return value**
 
-Returns 0 if success, otherwise an error code.
+Returns 0 if successful, otherwise an error code.
 
 ### getLocation
 
@@ -278,7 +278,7 @@ A `Quadrilateral` object which represents the location of the text line.
 
 ### setLocation
 
-Set the location of the text line.
+Sets the location of the text line.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -299,7 +299,7 @@ func setLocation(_ location: Quadrilateral) -> Int
 
 **Return value**
 
-Returns 0 if success, otherwise an error code.
+Returns 0 if successful, otherwise an error code.
 
 ### getStatus
 

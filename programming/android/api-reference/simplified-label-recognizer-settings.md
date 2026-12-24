@@ -10,7 +10,7 @@ breadcrumbText: SimplifiedLabelRecognizerSettings
 
 # SimplifiedLabelRecognizerSettings
 
-The `SimplifiedLabelRecognizerSettings` class contains settings for label recognition. It is a sub-parameter of `SimplifiedCaptureVisionSettings`
+The `SimplifiedLabelRecognizerSettings` class contains settings for label recognition. It is a sub-parameter of `SimplifiedCaptureVisionSettings`.
 
 ## Definition
 
@@ -26,7 +26,7 @@ class SimplifiedLabelRecognizerSettings
 
 | Method               | Description |
 |----------------------|-------------|
-| [`toJSON`](#tojson) | Generate the current `SimplifiedLabelRecognizerSettings` object to a JSON string. |
+| [`toJSON`](#tojson) | Convert the current `SimplifiedLabelRecognizerSettings` object to a JSON string. |
 | [`fromJSON`](#fromjson) | Generate a `SimplifiedLabelRecognizerSettings` object from a JSON string. |
 
 | Attribute | Type | Description |
@@ -48,7 +48,7 @@ String toJSON();
 
 **Return Value**
 
-The string that generated from the current `SimplifiedLabelRecognizerSettings` object.
+The string that is generated from the current `SimplifiedLabelRecognizerSettings` object.
 
 ### fromJSON
 

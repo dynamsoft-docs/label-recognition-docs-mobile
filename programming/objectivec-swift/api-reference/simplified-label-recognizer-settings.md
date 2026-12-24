@@ -11,7 +11,7 @@ permalink: /programming/objectivec-swift/api-reference/simplified-label-recogniz
 
 # DSSimplifiedLabelRecognizerSettings
 
-The `DSSimplifiedLabelRecognizerSettings` class contains settings for label recognition. It is a sub-parameter of `DSSimplifiedCaptureVisionSettings`
+The `DSSimplifiedLabelRecognizerSettings` class contains settings for label recognition. It is a sub-parameter of `DSSimplifiedCaptureVisionSettings`.
 
 ## Definition
 

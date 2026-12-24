@@ -19,7 +19,7 @@ In this article, you will learn:
 
 ## Preparations
 
-UI configuring APIs are all included in the [CameraView]({{ site.dce_android }}auxiliary-api/dcecameraview.html){:target="_blank"} class. All the UI configurations are implemented via the `CameraView` instance. You can use the following steps to get prepared for UI configurations. These steps are also mentioned in the [Getting started](user-guide.md).
+UI configuration APIs are all included in the [CameraView]({{ site.dce_android }}auxiliary-api/dcecameraview.html){:target="_blank"} class. All the UI configurations are implemented via the `CameraView` instance. You can use the following steps to get prepared for UI configurations. These steps are also mentioned in the [Getting started](user-guide.md).
 
 ```java
 import com.dynamsoft.dce.*;
@@ -45,7 +45,7 @@ DrawingLayer layer = cameraView.getDrawingLayer(DrawingLayer.DLR_LAYER_ID);
 layer.setDefaultStyle(DrawingStyleManager.STYLE_BLUE_STROKE);
 ```
 
-Set the style of the highlight overlays with a use defined style:
+Set the style of the highlight overlays with a user-defined style:
 
 ```java
 // Get the layer first.
@@ -58,7 +58,7 @@ layer.setDefaultStyle(style);
 
 ## How to Add a Clickable Torchlight Button
 
-In the `cameraView`, there is a build-in clickable torch button that can control the status of the torchlight. By invoking APIs, you can control the parameters such as position, size and icon of the button.
+In the `cameraView`, there is a built-in clickable torch button that can control the status of the torchlight. By invoking APIs, you can control the parameters such as position, size and icon of the button.
 
 To display the torch button on the UI:
 
@@ -67,7 +67,7 @@ To display the torch button on the UI:
 cameraView.setTorchButtonVisible(true);
 ```
 
-If you set the position or images to nil value, they will be set to the default value.
+If you set the position or images to null, they will be set to the default value.
 
 ```java
 // You can change the position, size, and displayed image of the button.

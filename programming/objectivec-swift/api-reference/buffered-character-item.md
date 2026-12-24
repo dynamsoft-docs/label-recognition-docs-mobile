@@ -2,7 +2,7 @@
 layout: default-layout
 title: DSBufferedCharacterItem - Dynamsoft Label Recognizer iOS Edition
 description: The class DSBufferedCharacterItem of Dynamsoft Label Recognizer iOS edition represents a buffered character.
-keywords: Buffered Character Item Set
+keywords: Buffered Character Item
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true

@@ -27,7 +27,7 @@ class RecognizedTextLinesResult : CapturedResultBase
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`Items`](#items) | *TextLineResultItem[]* | Gets the text line result item at the specified index. |
+| [`Items`](#items) | *TextLineResultItem[]* | Gets all the text line result items. |
 
 The following properties are inherited from [`CapturedResultBase`]({{ site.dcv_maui_api }}core/captured-result-base.html):
 

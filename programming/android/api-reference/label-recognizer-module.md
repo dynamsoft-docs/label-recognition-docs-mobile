@@ -29,7 +29,7 @@ class LabelRecognizerModule
 | ------ | ----------- |
 | [getVersion](#getversion) | Get the version of the `DynamsoftLabelRecognizer` module. |
 
-## getVersion
+### getVersion
 
 Get the version of the `DynamsoftLabelRecognizer` module.
 

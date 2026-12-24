@@ -1,15 +1,15 @@
 ---
 layout: default-layout
 title: SimplifiedLabelRecognizerSettings - Dynamsoft Capture Vision React Native Edition API Reference
-description: Interface SimplifiedLabelRecognizerSettings of Dynamsoft Capture Vision React Native contains label recognition setting of Dynamsoft Capture Vision Flutter edition
-keywords: Flutter, SimplifiedLabelRecognizerSettings
+description: Interface SimplifiedLabelRecognizerSettings of Dynamsoft Capture Vision React Native contains label recognition setting of Dynamsoft Capture Vision React Native edition
+keywords: React Native, SimplifiedLabelRecognizerSettings
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 ---
 
 # SimplifiedLabelRecognizerSettings
 
-Interface `SimplifiedLabelRecognizerSettings` contains settings for label recognition. It is a sub-parameter of `SimplifiedCaptureVisionSettings`
+Interface `SimplifiedLabelRecognizerSettings` contains settings for label recognition. It is a sub-parameter of `SimplifiedCaptureVisionSettings`.
 
 ## Definition
 

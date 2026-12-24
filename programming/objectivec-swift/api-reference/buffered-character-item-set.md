@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: DSBufferedCharacterItemSet - Dynamsoft Label Recognizer iOS Edition
-description: The class DSBufferedCharacterItemSet of Dynamsoft Label Recognizer iOS edition represents the buffered characters and the character clusters that generated from the buffered characters.
+description: The class DSBufferedCharacterItemSet of Dynamsoft Label Recognizer iOS edition represents the buffered characters and the character clusters that are generated from the buffered characters.
 keywords: Buffered Character Item Set
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
@@ -11,7 +11,7 @@ breadcrumbText: DSBufferedCharacterItemSet
 
 # DSBufferedCharacterItemSet
 
-The `DSBufferedCharacterItemSet` class represents the buffered characters and the character cluster that generated from the buffered characters.
+The `DSBufferedCharacterItemSet` class represents the buffered characters and the character cluster that is generated from the buffered characters.
 
 ## Definition
 
@@ -34,12 +34,12 @@ class BufferedCharacterItemSet: NSObject
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`items`](#items) | *NSArray<DSBufferedCharacterItem \*> \** | An array of `BufferedCharacterItem` objects that represents the buffered characters. |
-| [`characterClusters`](#characterclusters) | *NSArray<DSCharacterCluster \*> \** | An array of `CharacterCluster` objects that represents the clustered characters. |
+| [`items`](#items) | *NSArray<DSBufferedCharacterItem \*> \** | An array of `BufferedCharacterItem` objects that represent the buffered characters. |
+| [`characterClusters`](#characterclusters) | *NSArray<DSCharacterCluster \*> \** | An array of `CharacterCluster` objects that represent the clustered characters. |
 
 ### items
 
-An array of `BufferedCharacterItem` objects that represents the buffered characters.
+An array of `BufferedCharacterItem` objects that represent the buffered characters.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -56,7 +56,7 @@ var items: [BufferedCharacterItem] { get }
 
 ### characterClusters
 
-An array of `CharacterCluster` objects that represents the clustered characters.
+An array of `CharacterCluster` objects that represent the clustered characters.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

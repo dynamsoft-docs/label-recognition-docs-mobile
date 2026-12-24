@@ -35,7 +35,7 @@ class RecognizedTextLinesResult: CapturedResultBase
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`items`](#items) | *NSArray<DSTextLineResultItem \*> \** | All the text line result items that recognized from the image in an array of [`DSTextLineResultItem`](text-line-result-item.md). |
+| [`items`](#items) | *NSArray<DSTextLineResultItem \*> \** | All the text line result items that are recognized from the image in an array of [`DSTextLineResultItem`](text-line-result-item.md). |
 
 The following attributes are inherited from [`DSCapturedResultBase`]({{ site.dcv_ios_api }}core/basic-structures/captured-result-base.html):
 
@@ -49,7 +49,7 @@ The following attributes are inherited from [`DSCapturedResultBase`]({{ site.dcv
 
 ### items
 
-All the text line result items that recognized from the image in an array of [`DSTextLineResultItem`](text-line-result-item.md).
+All the text line result items that are recognized from the image in an array of [`DSTextLineResultItem`](text-line-result-item.md).
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

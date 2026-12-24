@@ -1,8 +1,8 @@
 ---
 layout: default-layout
-title: RawTextLine - Dynamsoft Label Recognizer iOS Edition
-description: The class RawTextLine of Dynamsoft Label Recognizer iOS edition represents a unit which holds the raw text lines.
-keywords: raw text lines unit, intermediate result unit
+title: RawTextLine - Dynamsoft Label Recognizer Android Edition
+description: The class RawTextLine of Dynamsoft Label Recognizer Android edition represents a raw text line.
+keywords: raw text line
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true
@@ -57,7 +57,7 @@ Returns the text of the text line.
 
 ### setText
 
-Returns the recognized text.
+Sets the recognized text.
 
 ```java
 void setText(string text);
@@ -109,7 +109,7 @@ int setCharacterResults(CharacterResult[] characterResults);
 
 **Return value**
 
-Returns 0 if success, otherwise an error code.
+Returns 0 if successful, otherwise an error code.
 
 ### getRowNumber
 
@@ -137,7 +137,7 @@ int setRowNumber(int rowNumber);
 
 **Return value**
 
-Returns 0 if success, otherwise an error code.
+Returns 0 if successful, otherwise an error code.
 
 ### getSpecificationName
 
@@ -165,7 +165,7 @@ int setSpecificationName(String specificationName);
 
 **Return value**
 
-Returns 0 if success, otherwise an error code.
+Returns 0 if successful, otherwise an error code.
 
 ### getLocation
 
@@ -181,7 +181,7 @@ A `Quadrilateral` object which represents the location of the text line.
 
 ### setLocation
 
-Set the location of the text line.
+Sets the location of the text line.
 
 ```java
 int setLocation(Quadrilateral location);
@@ -193,7 +193,7 @@ int setLocation(Quadrilateral location);
 
 **Return value**
 
-Returns 0 if success, otherwise an error code.
+Returns 0 if successful, otherwise an error code.
 
 ### getStatus
 

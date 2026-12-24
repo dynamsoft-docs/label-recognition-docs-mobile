@@ -28,7 +28,7 @@ class RecognizedTextLinesResult extends CapturedResultBase
 
 | Method | Description |
 | ------ | ----------- |
-| [`getItems`](#getitems) | Gets the text line result item at the specified index. |
+| [`getItems`](#getitems) | Gets all the text line result items. |
 
 The following methods are inherited from [`CapturedResultBase`]({{ site.dcv_android_api }}core/basic-structures/captured-result-base.html):
 

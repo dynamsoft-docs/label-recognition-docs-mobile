@@ -11,7 +11,7 @@ needGenerateH3Content: true
 
 ## From Version 2.x to 3.x
 
-Dynamsoft Label Recognizer SDK has been refactored to integrate with [`DynamsoftCaptureVision (DCV)`]({{ site.dcv_introduction }}){:target="_blank"} architecture. To upgrade from version 2.x or earlier to 3.x, we recommend you to follow the [User Guide](user-guide.md) and re-write your codes.
+Dynamsoft Label Recognizer SDK has been refactored to integrate with [`DynamsoftCaptureVision (DCV)`]({{ site.dcv_introduction }}){:target="_blank"} architecture. To upgrade from version 2.x or earlier to 3.x, we recommend you to follow the [User Guide](user-guide.md) and rewrite your code.
 
 ### Update the Libraries to 3.x Version
 
@@ -76,7 +76,7 @@ LicenseManager.initLicense("Put your license here", this, new LicenseVerificatio
 
 ### Update Single Image Recognizing APIs
 
-The APIs for recognizing text from single image has been adjusted as follows:
+The APIs for recognizing text from a single image have been adjusted as follows:
 
 | Old APIs | New APIs |
 | :----------- | :------- |
@@ -88,7 +88,7 @@ The APIs for recognizing text from single image has been adjusted as follows:
 
 ### Update Video Streaming Recognizing APIs
 
-The APIs for recognizing video frames has been adjusted as follows:
+The APIs for recognizing video frames have been adjusted as follows:
 
 | Old APIs | New APIs |
 | :----------- | :------- |
@@ -118,7 +118,7 @@ The template-based APIs have been updated as follows:
 
 The class `DLRRuntimeSettings` has been refactored. It retains commonly used properties while removing the previously complex property settings, which are now exclusively supported through templates.
 
-The APIs for accessing and updating `DLRRuntimeSettings` has been adjusted as follows:
+The APIs for accessing and updating `DLRRuntimeSettings` have been adjusted as follows:
 
 | Old APIs | New APIs |
 | :----------- | :------- |

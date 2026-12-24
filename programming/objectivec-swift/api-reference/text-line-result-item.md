@@ -40,7 +40,7 @@ class TextLineResultItem: CapturedResultItem
 | [`location`](#location) | *DSQuadrilateral \** | The location of the text line in the form of a quadrilateral. |
 | [`confidence`](#confidence) | *NSInteger* | The confidence of the text line recognition result. |
 | [`characterResults`](#characterresults) | *NSArray<DSCharacterResult \*> \** | All the characters in the text line. Each character is represented by a [`CharacterResult`](character-result.md) object. |
-| [`specificationName`](#specificationname) | *NSString \** | the name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`. |
+| [`specificationName`](#specificationname) | *NSString \** | The name of the [`TextLineSpecification`]({{site.dcv_parameter_reference}}text-line-specification/) object that generated this `TextLineResultItem`. |
 | [`rawText`](#rawtext) | *NSString \** | The recognized raw text, excluding any concatenation separators. |
 
 ### text

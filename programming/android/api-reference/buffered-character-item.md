@@ -2,7 +2,7 @@
 layout: default-layout
 title: BufferedCharacterItem - Dynamsoft Label Recognizer Android Edition
 description: The class BufferedCharacterItem of Dynamsoft Label Recognizer Android edition represents a buffered character.
-keywords: Buffered Character Item Set
+keywords: Buffered Character Item
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true

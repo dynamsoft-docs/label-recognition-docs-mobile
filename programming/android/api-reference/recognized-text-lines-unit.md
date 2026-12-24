@@ -67,7 +67,7 @@ RecognizedTextLineElement[] getRecognizedTextLines();
 
 **Return value**
 
-An array of [`RecognizedTextLineElement`](recognized-text-line-element.md) that contains all recognized text line of this unit.
+An array of [`RecognizedTextLineElement`](recognized-text-line-element.md) that contains all recognized text lines of this unit.
 
 ### getCount
 

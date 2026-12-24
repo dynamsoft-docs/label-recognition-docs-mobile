@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: RawTextLinesUnit - Dynamsoft Label Recognizer iOS Edition
-description: The class RawTextLinesUnit of Dynamsoft Label Recognizer iOS edition represents a unit which holds the raw text lines.
+title: RawTextLinesUnit - Dynamsoft Label Recognizer Android Edition
+description: The class RawTextLinesUnit of Dynamsoft Label Recognizer Android edition represents a unit which holds the raw text lines.
 keywords: raw text lines unit, intermediate result unit
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
@@ -12,8 +12,6 @@ breadcrumbText: RawTextLinesUnit
 # RawTextLinesUnit
 
 The `RawTextLinesUnit` class represents a unit which holds the raw text lines.
-
-## Definition
 
 ## Definition
 

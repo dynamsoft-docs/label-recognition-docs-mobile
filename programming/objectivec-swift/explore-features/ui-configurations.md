@@ -19,7 +19,7 @@ In this article, you will learn:
 
 ## Introduction
 
-UI configurations APIs are all included in the [CameraView]({{site.dce_ios}}auxiliary-api/dcecameraview.html){:target="_blank"} class. All the UI configurations are implemented via the CameraView instance. You can use the following steps to get prepared for UI configurations. These steps are also mentioned in the [Getting started](../user-guide.md).
+UI configuration APIs are all included in the [CameraView]({{site.dce_ios}}auxiliary-api/dcecameraview.html){:target="_blank"} class. All the UI configurations are implemented via the CameraView instance. You can use the following steps to get prepared for UI configurations. These steps are also mentioned in the [Getting started](../user-guide.md).
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -78,7 +78,7 @@ layer = cameraView.getDrawingLayer(DrawingLayerId.DLR.rawValue)
 layer.setDefaultStyle(DrawingStyleId.blueStroke.rawValue)
 ```
 
-Set the style of the highlight overlays with a use defined style:
+Set the style of the highlight overlays with a user-defined style:
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -105,7 +105,7 @@ layer.setDefaultStyle(styleID)
 
 ## How to add a clickable Torchlight Button
 
-In the `cameraView`, there is a build-in clickable torch button that can control the status of the torchlight. By invoking the proper API in the `CameraView` class, you can control the parameters such as position, size, icon, and visibility of the button.
+In the `cameraView`, there is a built-in clickable torch button that can control the status of the torchlight. By invoking the proper API in the `CameraView` class, you can control the parameters such as position, size, icon, and visibility of the button.
 
 To display the torch button:
 
@@ -124,7 +124,7 @@ To display the torch button:
 cameraView.torchButtonVisible = true
 ```
 
-`torchOnImage` and `torchOffImage` can define the icon images that are displayed when the torch is on and off, respectively. If you set the position or images to nil value, they will be set to the default value.
+`torchOnImage` and `torchOffImage` can define the icon images that are displayed when the torch is on and off, respectively. If you set the position or images to nil, they will be set to the default value.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
