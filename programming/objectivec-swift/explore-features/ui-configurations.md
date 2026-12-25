@@ -34,6 +34,8 @@ UI configuration APIs are all included in the [CameraView]({{site.dce_ios}}auxil
 import DynamsoftCameraEnhancer
 ```
 
+If your project uses `DynamsoftCaptureVisionBundle`, import `DynamsoftCaptureVisionBundle` instead, because it includes the `CameraView` class.
+
 ## How to Highlight Recognized Text Lines
 
 Turn on/off the highlight overlay:
