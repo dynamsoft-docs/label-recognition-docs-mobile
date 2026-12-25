@@ -156,7 +156,7 @@ The following properties can only be set via a template file. Please [contact us
 | ------------------------------- | ----------------------- |
 | `binarizationModes` | [`ImageParameter.BinarizationModes`]({{ site.dcv_parameters_reference }}image-parameter/binarization-modes.html?lproduct=dlr&repoType=core){:target="_blank"} |
 | `dictionaryPath` | [`LabelRecognizerTaskSettings.DictionaryPath`]({{ site.dcv_parameters_reference }}label-recognizer-task-settings/dictionary-path.html?lproduct=dlr&repoType=core){:target="_blank"} |
-| `dictionaryCorrectionThreshold` | [`LabelRecognizerTaskSettings.DictionaryCorrectionThreshold`]({{ site.dcv_parameters_reference }}label-recognizer-task-settings/dictionary-correction-thresholds.html?lproduct=dlr&repoType=core){:target="_blank"} |
+| `dictionaryCorrectionThreshold` | [`LabelRecognizerTaskSettings.DictionaryCorrectionThresholds`]({{ site.dcv_parameters_reference }}label-recognizer-task-settings/dictionary-correction-thresholds.html?lproduct=dlr&repoType=core){:target="_blank"} |
 
 | PublicRuntimeSettings.furtherModes Property | Template File Parameter |
 | ---------------------- | ----------------------- |

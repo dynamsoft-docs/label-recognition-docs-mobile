@@ -178,7 +178,7 @@ The following properties are replaced by similar properties under `DSSimplifiedL
 | PublicRuntimeSettings Property | DSSimplifiedLabelRecognizerSettings Property | Template File Parameter |
 | ------------------------------- | ----------------------------------------- | ----------------------- |
 | `characterModelName` | [`characterModelName`]({{ site.dlr_ios_api }}simplified-label-recognizer-settings.html#charactermodelname) | [`TextLineSpecification.CharacterModelName`]({{ site.dcv_parameters_reference }}text-line-specification/character-model-name.html?lproduct=dlr&repoType=core){:target="_blank"} |
-| `maxThreadCount` | [`maxThreadsInOneTask`]({{ site.dlr_ios_api }}simplified-label-recognizer-settings.html#maxthreadsinonetask) | [`DynamsoftLabelRecognizerTaskSetting.MaxThreadsInOneTask`]({{ site.dcv_parameters_reference }}label-recognizer-task-settings/max-threads-in-one-task.html?lproduct=dlr&repoType=core){:target="_blank"} |
+| `maxThreadCount` | [`maxThreadsInOneTask`]({{ site.dlr_ios_api }}simplified-label-recognizer-settings.html#maxthreadsinonetask) | [`LabelRecognizerTaskSetting.MaxThreadsInOneTask`]({{ site.dcv_parameters_reference }}label-recognizer-task-settings/max-threads-in-one-task.html?lproduct=dlr&repoType=core){:target="_blank"} |
 
 | FurtherModes Property | DSSimplifiedLabelRecognizerSettings Property | Template File Parameter |
 | ---------------------- | ----------------------------------------- | ----------------------- |
@@ -192,8 +192,8 @@ The following properties can only be set via a template file. Please [contact us
 | PublicRuntimeSettings Property | Template File Parameter |
 | ------------------------------- | ----------------------- |
 | `binarizationModes` | [`ImageParameter.BinarizationModes`]({{ site.dcv_parameters_reference }}image-parameter/binarization-modes.html?lproduct=dlr&repoType=core){:target="_blank"} |
-| `dictionaryPath` | [`DynamsoftLabelRecognizerTaskSettings.DictionaryPath`]({{ site.dcv_parameters_reference }}label-recognizer-task-settings/dictionary-path.html?lproduct=dlr&repoType=core){:target="_blank"} |
-| `dictionaryCorrectionThreshold` | [`DynamsoftLabelRecognizerTaskSettings.DictionaryCorrectionThreshold`]({{ site.dcv_parameters_reference }}label-recognizer-task-settings/dictionary-correction-thresholds.html?lproduct=dlr&repoType=core){:target="_blank"} |
+| `dictionaryPath` | [`LabelRecognizerTaskSettings.DictionaryPath`]({{ site.dcv_parameters_reference }}label-recognizer-task-settings/dictionary-path.html?lproduct=dlr&repoType=core){:target="_blank"} |
+| `dictionaryCorrectionThreshold` | [`LabelRecognizerTaskSettings.DictionaryCorrectionThresholds`]({{ site.dcv_parameters_reference }}label-recognizer-task-settings/dictionary-correction-thresholds.html?lproduct=dlr&repoType=core){:target="_blank"} |
 
 | PublicRuntimeSettings.furtherModes Property | Template File Parameter |
 | ---------------------- | ----------------------- |
