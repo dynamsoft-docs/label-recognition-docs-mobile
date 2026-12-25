@@ -15,7 +15,7 @@ enableLanguageSelection: false
 In this article, you will learn:
 
 - How to highlight the text lines
-- How to add clickable torchlight button
+- How to add a clickable torchlight button
 
 ## Preparations
 
