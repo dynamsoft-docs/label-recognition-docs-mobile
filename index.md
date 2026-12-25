@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: Index Page - Dynamsoft Label Recognition Mobile Edition
-description: This is the Index Page Dynamsoft Label Recognition Mobile Editions
+title: Index Page - Dynamsoft Label Recognizer Mobile Edition
+description: This is the index page of the Dynamsoft Label Recognizer Mobile Editions
 keywords: objective-c, oc, swift, Android, index
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
